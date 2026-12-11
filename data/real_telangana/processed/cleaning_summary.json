@@ -1,0 +1,60 @@
+{
+  "manual": {
+    "raw_file": "gwl_manual_quarterly_telangana-gw_ts_1991_2020.csv",
+    "input_rows": 153621,
+    "output_rows": 153621,
+    "unique_stations": 1024,
+    "invalid_timestamps": 0,
+    "non_numeric_water_levels": 0,
+    "exact_row_duplicates_detected": 0,
+    "station_timestamp_duplicates_detected": 0,
+    "rows_removed_as_exact_duplicates": 0,
+    "outliers_removed": 0,
+    "missing_counts": {
+      "station_id": 0,
+      "agency": 0,
+      "state": 0,
+      "district": 0,
+      "tehsil": 0,
+      "block": 117161,
+      "village": 117161,
+      "latitude": 869,
+      "longitude": 869,
+      "timestamp": 0,
+      "water_level_m": 0,
+      "source_type": 0,
+      "source_frequency": 0,
+      "data_source": 0
+    },
+    "data_source": "REAL_TELANGANA_GWD"
+  },
+  "telemetry": {
+    "raw_file": "gwl_tel_6_hourly_telangana-gw_ts_1991_2020.csv",
+    "input_rows": 3865,
+    "output_rows": 3865,
+    "unique_stations": 16,
+    "invalid_timestamps": 0,
+    "non_numeric_water_levels": 0,
+    "exact_row_duplicates_detected": 0,
+    "station_timestamp_duplicates_detected": 0,
+    "rows_removed_as_exact_duplicates": 0,
+    "outliers_removed": 0,
+    "missing_counts": {
+      "station_id": 0,
+      "agency": 0,
+      "state": 0,
+      "district": 0,
+      "tehsil": 0,
+      "block": 0,
+      "village": 0,
+      "latitude": 0,
+      "longitude": 0,
+      "timestamp": 0,
+      "water_level_m": 0,
+      "source_type": 0,
+      "source_frequency": 0,
+      "data_source": 0
+    },
+    "data_source": "REAL_TELANGANA_GWD"
+  }
+}

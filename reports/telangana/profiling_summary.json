@@ -1,0 +1,485 @@
+{
+  "manual": {
+    "file": "gwl_manual_quarterly_telangana-gw_ts_1991_2020.csv",
+    "rows": 153621,
+    "columns_count": 21,
+    "columns": [
+      "SlNo",
+      "Station",
+      "Agency",
+      "State LGD Code",
+      "State",
+      "District LGD Code",
+      "District",
+      "Tehsil",
+      "Block",
+      "Village",
+      "River",
+      "Basin",
+      "Tributary",
+      "Subtributary",
+      "SubSubtributary",
+      "Local River",
+      "Latitude",
+      "Longitude",
+      "RL_MSL",
+      "Data Acquisition Time",
+      "Groundwater Level Quarterly Manual (meter)"
+    ],
+    "groundwater_column": "Groundwater Level Quarterly Manual (meter)",
+    "unique_stations": 1024,
+    "unique_districts": 33,
+    "districts": [
+      "ADILABAD",
+      "BHADRADRI",
+      "BHUPALPALLY",
+      "HYDERABAD",
+      "JAGITYAL",
+      "JANGAON",
+      "JOGULAMBA(GADWAL)",
+      "KAMAREDDY",
+      "KARIMNAGAR",
+      "KHAMMAM",
+      "KUMURAM BHEEM",
+      "MAHABUBABAD",
+      "MAHBUBNAGAR",
+      "MANCHERIAL",
+      "MEDAK",
+      "MEDCHAL",
+      "MULUGU",
+      "NAGARKURNOOL",
+      "NALGONDA",
+      "NARAYANPET",
+      "NIRMAL",
+      "NIZAMABAD",
+      "PEDDAPALLY",
+      "RANGA REDDY",
+      "SANGA REDDY",
+      "SIDDIPET",
+      "SIRCILLA",
+      "SURYAPET",
+      "VIKARABAD",
+      "WANAPARTHY",
+      "WARANGAL RURAL",
+      "WARANGAL URBAN",
+      "YADADRI"
+    ],
+    "agencies": [
+      "Telangana GW"
+    ],
+    "coordinates": {
+      "rows_with_valid_lat_lon": 152752,
+      "rows_missing_lat_lon": 869,
+      "stations_with_valid_coords": 1018,
+      "stations_missing_coords": 6,
+      "lat_min": 15.896441,
+      "lat_max": 19.83196,
+      "lon_min": 77.319826,
+      "lon_max": 81.18
+    },
+    "missing_values_per_column": {
+      "SlNo": 0,
+      "Station": 0,
+      "Agency": 0,
+      "State LGD Code": 0,
+      "State": 0,
+      "District LGD Code": 0,
+      "District": 0,
+      "Tehsil": 0,
+      "Block": 0,
+      "Village": 0,
+      "River": 0,
+      "Basin": 0,
+      "Tributary": 0,
+      "Subtributary": 0,
+      "SubSubtributary": 0,
+      "Local River": 0,
+      "Latitude": 869,
+      "Longitude": 869,
+      "RL_MSL": 153621,
+      "Data Acquisition Time": 0,
+      "Groundwater Level Quarterly Manual (meter)": 0
+    },
+    "dash_placeholders_per_column": {
+      "Station": 0,
+      "Agency": 0,
+      "State": 0,
+      "District": 0,
+      "Tehsil": 0,
+      "Block": 117161,
+      "Village": 117161,
+      "River": 153621,
+      "Basin": 153621,
+      "Tributary": 153621,
+      "Subtributary": 153621,
+      "SubSubtributary": 153621,
+      "Local River": 153621,
+      "Data Acquisition Time": 0
+    },
+    "duplicates": {
+      "exact_full_row_duplicates": 0,
+      "content_duplicates_excluding_slno": 0,
+      "duplicate_station_timestamp_pairs": 0
+    },
+    "timestamps": {
+      "min_timestamp": "2007-05-01T00:00:00",
+      "max_timestamp": "2020-01-22T00:00:00",
+      "invalid_or_missing_timestamps": 0
+    },
+    "water_level_stats": {
+      "non_null_count": 153621,
+      "non_numeric_values": 0,
+      "min_m": -0.73,
+      "q25_m": 0.0,
+      "median_m": 2.21,
+      "mean_m": 5.9453,
+      "q75_m": 10.13,
+      "max_m": 68.4,
+      "std_m": 7.8928,
+      "negative_count": 5,
+      "exact_zero_count": 72273,
+      "positive_count": 81343,
+      "iqr_outlier_fences_m": [
+        -15.195,
+        25.325
+      ],
+      "iqr_outlier_count": 4447,
+      "large_consecutive_jumps_gt_10m": 2889,
+      "station_sign_conventions": {
+        "positive_only_or_zero_stations": 1015,
+        "negative_only_stations": 0,
+        "mixed_sign_stations": 3,
+        "all_zero_stations": 6
+      }
+    },
+    "sampling_intervals": {
+      "total_intervals": 152597,
+      "min_hours": 288.0,
+      "p25_hours": 720.0,
+      "median_hours": 744.0,
+      "p75_hours": 744.0,
+      "max_hours": 10656.0,
+      "median_days_across_stations": {
+        "min": 31.0,
+        "median": 31.0,
+        "max": 31.0
+      },
+      "interval_bucket_counts": {
+        "25d_to_35d (~monthly)": 147470,
+        "36d_to_74d": 2838,
+        "2d_to_24d": 2048,
+        ">110d (multi_quarter_or_gap)": 227,
+        "75d_to_110d (~quarterly)": 14
+      }
+    },
+    "station_sufficiency": {
+      "min_obs_threshold": 12,
+      "obs_per_station_min": 136,
+      "obs_per_station_median": 153.0,
+      "obs_per_station_max": 153,
+      "insufficient_station_count": 0,
+      "insufficient_stations_sample": []
+    }
+  },
+  "telemetry": {
+    "file": "gwl_tel_6_hourly_telangana-gw_ts_1991_2020.csv",
+    "rows": 3865,
+    "columns_count": 21,
+    "columns": [
+      "SlNo",
+      "Station",
+      "Agency",
+      "State LGD Code",
+      "State",
+      "District LGD Code",
+      "District",
+      "Tehsil",
+      "Block",
+      "Village",
+      "River",
+      "Basin",
+      "Tributary",
+      "Subtributary",
+      "SubSubtributary",
+      "Local River",
+      "Latitude",
+      "Longitude",
+      "RL_MSL",
+      "Data Acquisition Time",
+      "Groundwater Level Telemetry Quadridaily (meter)"
+    ],
+    "groundwater_column": "Groundwater Level Telemetry Quadridaily (meter)",
+    "unique_stations": 16,
+    "unique_districts": 10,
+    "districts": [
+      "JANGAON",
+      "KAMAREDDY",
+      "KHAMMAM",
+      "MAHABUBABAD",
+      "MEDCHAL",
+      "NAGARKURNOOL",
+      "NALGONDA",
+      "NARAYANPET",
+      "SIDDIPET",
+      "SURYAPET"
+    ],
+    "agencies": [
+      "Telangana GW"
+    ],
+    "coordinates": {
+      "rows_with_valid_lat_lon": 3865,
+      "rows_missing_lat_lon": 0,
+      "stations_with_valid_coords": 16,
+      "stations_missing_coords": 0,
+      "lat_min": 16.591944,
+      "lat_max": 18.483056,
+      "lon_min": 77.651944,
+      "lon_max": 80.27
+    },
+    "missing_values_per_column": {
+      "SlNo": 0,
+      "Station": 0,
+      "Agency": 0,
+      "State LGD Code": 0,
+      "State": 0,
+      "District LGD Code": 0,
+      "District": 0,
+      "Tehsil": 0,
+      "Block": 0,
+      "Village": 0,
+      "River": 0,
+      "Basin": 0,
+      "Tributary": 0,
+      "Subtributary": 0,
+      "SubSubtributary": 0,
+      "Local River": 0,
+      "Latitude": 0,
+      "Longitude": 0,
+      "RL_MSL": 3865,
+      "Data Acquisition Time": 0,
+      "Groundwater Level Telemetry Quadridaily (meter)": 0
+    },
+    "dash_placeholders_per_column": {
+      "Station": 0,
+      "Agency": 0,
+      "State": 0,
+      "District": 0,
+      "Tehsil": 0,
+      "Block": 0,
+      "Village": 0,
+      "River": 3865,
+      "Basin": 3865,
+      "Tributary": 3865,
+      "Subtributary": 3865,
+      "SubSubtributary": 3865,
+      "Local River": 3865,
+      "Data Acquisition Time": 0
+    },
+    "duplicates": {
+      "exact_full_row_duplicates": 0,
+      "content_duplicates_excluding_slno": 0,
+      "duplicate_station_timestamp_pairs": 0
+    },
+    "timestamps": {
+      "min_timestamp": "1999-11-30T00:00:00",
+      "max_timestamp": "2020-12-31T21:00:00",
+      "invalid_or_missing_timestamps": 0
+    },
+    "water_level_stats": {
+      "non_null_count": 3865,
+      "non_numeric_values": 0,
+      "min_m": -21.812,
+      "q25_m": -5.57,
+      "median_m": -1.159,
+      "mean_m": 8.6656,
+      "q75_m": 30.6,
+      "max_m": 31.4,
+      "std_m": 18.3545,
+      "negative_count": 2311,
+      "exact_zero_count": 1,
+      "positive_count": 1553,
+      "iqr_outlier_fences_m": [
+        -59.825,
+        84.855
+      ],
+      "iqr_outlier_count": 0,
+      "large_consecutive_jumps_gt_10m": 1,
+      "station_sign_conventions": {
+        "positive_only_or_zero_stations": 6,
+        "negative_only_stations": 8,
+        "mixed_sign_stations": 1,
+        "all_zero_stations": 1
+      }
+    },
+    "sampling_intervals": {
+      "total_intervals": 3849,
+      "min_hours": 0.0167,
+      "p25_hours": 6.0,
+      "median_hours": 6.0,
+      "p75_hours": 6.0,
+      "max_hours": 54756.0,
+      "median_days_across_stations": {
+        "min": 0.25,
+        "median": 0.25,
+        "max": 0.5
+      },
+      "interval_bucket_counts": {
+        "6h (nominal_6_hourly)": 3746,
+        "<1h (sub_hourly)": 76,
+        "1h_to_23h": 23,
+        ">110d (multi_quarter_or_gap)": 2,
+        "25d_to_35d (~monthly)": 1,
+        "36d_to_74d": 1
+      }
+    },
+    "station_sufficiency": {
+      "min_obs_threshold": 24,
+      "obs_per_station_min": 1,
+      "obs_per_station_median": 313.5,
+      "obs_per_station_max": 433,
+      "insufficient_station_count": 5,
+      "insufficient_stations_sample": [
+        "TSGWD_1187",
+        "TSGWD_1193",
+        "TSGWD_1199",
+        "TSGWD_1457",
+        "TSGWD_1667"
+      ]
+    }
+  },
+  "cross_dataset_comparison": {
+    "shared_station_ids": [
+      "TSGWD_1155",
+      "TSGWD_1187",
+      "TSGWD_1189",
+      "TSGWD_1193",
+      "TSGWD_1199",
+      "TSGWD_1276",
+      "TSGWD_1315",
+      "TSGWD_1380",
+      "TSGWD_1429",
+      "TSGWD_1457",
+      "TSGWD_1483",
+      "TSGWD_1667",
+      "TSGWD_1778",
+      "TSGWD_3080",
+      "TSGWD_3142",
+      "TSGWD_4005"
+    ],
+    "shared_station_id_count": 16,
+    "nearest_manual_per_telemetry_station": [
+      {
+        "telemetry_station": "TSGWD_1155",
+        "telemetry_district": "JANGAON",
+        "nearest_manual_station": "TSGWD_1155",
+        "nearest_manual_district": "JANGAON",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1187",
+        "telemetry_district": "KAMAREDDY",
+        "nearest_manual_station": "TSGWD_1187",
+        "nearest_manual_district": "KAMAREDDY",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1189",
+        "telemetry_district": "KAMAREDDY",
+        "nearest_manual_station": "TSGWD_1189",
+        "nearest_manual_district": "KAMAREDDY",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1193",
+        "telemetry_district": "KAMAREDDY",
+        "nearest_manual_station": "TSGWD_1193",
+        "nearest_manual_district": "KAMAREDDY",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1199",
+        "telemetry_district": "KAMAREDDY",
+        "nearest_manual_station": "TSGWD_1199",
+        "nearest_manual_district": "KAMAREDDY",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1276",
+        "telemetry_district": "MAHABUBABAD",
+        "nearest_manual_station": "TSGWD_1276",
+        "nearest_manual_district": "MAHABUBABAD",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1315",
+        "telemetry_district": "NARAYANPET",
+        "nearest_manual_station": "TSGWD_1315",
+        "nearest_manual_district": "NARAYANPET",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1380",
+        "telemetry_district": "MEDCHAL",
+        "nearest_manual_station": "TSGWD_1380",
+        "nearest_manual_district": "MEDCHAL",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1429",
+        "telemetry_district": "NAGARKURNOOL",
+        "nearest_manual_station": "TSGWD_1429",
+        "nearest_manual_district": "NAGARKURNOOL",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1457",
+        "telemetry_district": "NALGONDA",
+        "nearest_manual_station": "TSGWD_1457",
+        "nearest_manual_district": "NALGONDA",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1483",
+        "telemetry_district": "NALGONDA",
+        "nearest_manual_station": "TSGWD_1483",
+        "nearest_manual_district": "NALGONDA",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1667",
+        "telemetry_district": "SIDDIPET",
+        "nearest_manual_station": "TSGWD_1667",
+        "nearest_manual_district": "SIDDIPET",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_1778",
+        "telemetry_district": "SURYAPET",
+        "nearest_manual_station": "TSGWD_1778",
+        "nearest_manual_district": "SURYAPET",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_3080",
+        "telemetry_district": "KHAMMAM",
+        "nearest_manual_station": "TSGWD_3080",
+        "nearest_manual_district": "KHAMMAM",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_3142",
+        "telemetry_district": "NALGONDA",
+        "nearest_manual_station": "TSGWD_3142",
+        "nearest_manual_district": "NALGONDA",
+        "distance_km": 0.0
+      },
+      {
+        "telemetry_station": "TSGWD_4005",
+        "telemetry_district": "KHAMMAM",
+        "nearest_manual_station": "TSGWD_4005",
+        "nearest_manual_district": "KHAMMAM",
+        "distance_km": 0.0
+      }
+    ]
+  }
+}
