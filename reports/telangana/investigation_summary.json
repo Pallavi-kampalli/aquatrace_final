@@ -1,0 +1,741 @@
+{
+  "zero_investigation": {
+    "total_records": 153621,
+    "total_zero_records": 72273,
+    "zero_pct_overall": 47.05,
+    "total_stations": 1024,
+    "all_zero_station_count": 6,
+    "all_zero_stations": [
+      {
+        "station_id": "TSGWD_1338",
+        "district": "MANCHERIAL",
+        "n_obs": 140,
+        "date_min": "2007-05-01",
+        "date_max": "2020-01-22"
+      },
+      {
+        "station_id": "TSGWD_1403",
+        "district": "MEDCHAL",
+        "n_obs": 136,
+        "date_min": "2007-05-01",
+        "date_max": "2019-09-01"
+      },
+      {
+        "station_id": "TSGWD_1409",
+        "district": "NAGARKURNOOL",
+        "n_obs": 136,
+        "date_min": "2007-05-01",
+        "date_max": "2019-09-01"
+      },
+      {
+        "station_id": "TSGWD_1444",
+        "district": "NALGONDA",
+        "n_obs": 136,
+        "date_min": "2007-05-01",
+        "date_max": "2019-09-01"
+      },
+      {
+        "station_id": "TSGWD_3053",
+        "district": "HYDERABAD",
+        "n_obs": 136,
+        "date_min": "2007-05-01",
+        "date_max": "2019-09-01"
+      },
+      {
+        "station_id": "TSGWD_3138",
+        "district": "VIKARABAD",
+        "n_obs": 136,
+        "date_min": "2007-05-01",
+        "date_max": "2019-09-01"
+      }
+    ],
+    "partial_zero_station_count": 885,
+    "no_zero_station_count": 133,
+    "zero_run_pattern_counts": {
+      "multiple_or_alternating_zero_runs": 604,
+      "leading_zero_then_nonzero": 186,
+      "no_zero": 133,
+      "interior_zero_block": 83,
+      "nonzero_then_trailing_zero": 7,
+      "all_zero": 6,
+      "leading_and_trailing_zeros": 5
+    },
+    "total_suspicious_zero_transitions_gt_5m": 2946,
+    "total_suspicious_zero_transitions_gt_10m": 1918,
+    "stations_with_jumps_gt_10m": 568,
+    "top_districts_by_zero_pct": [
+      {
+        "district": "BHADRADRI",
+        "n_stations": 62,
+        "n_obs": 8978,
+        "n_zero": 6187,
+        "zero_pct": 68.91
+      },
+      {
+        "district": "MULUGU",
+        "n_stations": 26,
+        "n_obs": 3848,
+        "n_zero": 2448,
+        "zero_pct": 63.62
+      },
+      {
+        "district": "MEDCHAL",
+        "n_stations": 32,
+        "n_obs": 4823,
+        "n_zero": 2913,
+        "zero_pct": 60.4
+      },
+      {
+        "district": "NALGONDA",
+        "n_stations": 100,
+        "n_obs": 15108,
+        "n_zero": 8675,
+        "zero_pct": 57.42
+      },
+      {
+        "district": "YADADRI",
+        "n_stations": 24,
+        "n_obs": 3658,
+        "n_zero": 1992,
+        "zero_pct": 54.46
+      },
+      {
+        "district": "BHUPALPALLY",
+        "n_stations": 30,
+        "n_obs": 4528,
+        "n_zero": 2456,
+        "zero_pct": 54.24
+      },
+      {
+        "district": "SURYAPET",
+        "n_stations": 33,
+        "n_obs": 4993,
+        "n_zero": 2673,
+        "zero_pct": 53.53
+      },
+      {
+        "district": "KHAMMAM",
+        "n_stations": 42,
+        "n_obs": 6058,
+        "n_zero": 3239,
+        "zero_pct": 53.47
+      },
+      {
+        "district": "SIDDIPET",
+        "n_stations": 53,
+        "n_obs": 8036,
+        "n_zero": 4083,
+        "zero_pct": 50.81
+      },
+      {
+        "district": "SIRCILLA",
+        "n_stations": 27,
+        "n_obs": 4126,
+        "n_zero": 2055,
+        "zero_pct": 49.81
+      }
+    ],
+    "bottom_districts_by_zero_pct": [
+      {
+        "district": "NIRMAL",
+        "n_stations": 17,
+        "n_obs": 2601,
+        "n_zero": 530,
+        "zero_pct": 20.38
+      },
+      {
+        "district": "WARANGAL RURAL",
+        "n_stations": 25,
+        "n_obs": 3808,
+        "n_zero": 877,
+        "zero_pct": 23.03
+      },
+      {
+        "district": "ADILABAD",
+        "n_stations": 15,
+        "n_obs": 2290,
+        "n_zero": 596,
+        "zero_pct": 26.03
+      },
+      {
+        "district": "WANAPARTHY",
+        "n_stations": 13,
+        "n_obs": 1976,
+        "n_zero": 519,
+        "zero_pct": 26.27
+      },
+      {
+        "district": "KAMAREDDY",
+        "n_stations": 36,
+        "n_obs": 5465,
+        "n_zero": 1795,
+        "zero_pct": 32.85
+      }
+    ],
+    "by_year": [
+      {
+        "year": 2007,
+        "n_obs": 8192,
+        "n_zero": 5542,
+        "zero_pct": 67.65
+      },
+      {
+        "year": 2008,
+        "n_obs": 12288,
+        "n_zero": 8237,
+        "zero_pct": 67.03
+      },
+      {
+        "year": 2009,
+        "n_obs": 12288,
+        "n_zero": 8210,
+        "zero_pct": 66.81
+      },
+      {
+        "year": 2010,
+        "n_obs": 12288,
+        "n_zero": 8088,
+        "zero_pct": 65.82
+      },
+      {
+        "year": 2011,
+        "n_obs": 12288,
+        "n_zero": 8149,
+        "zero_pct": 66.32
+      },
+      {
+        "year": 2012,
+        "n_obs": 12288,
+        "n_zero": 8052,
+        "zero_pct": 65.53
+      },
+      {
+        "year": 2013,
+        "n_obs": 12288,
+        "n_zero": 8011,
+        "zero_pct": 65.19
+      },
+      {
+        "year": 2014,
+        "n_obs": 12288,
+        "n_zero": 7792,
+        "zero_pct": 63.41
+      },
+      {
+        "year": 2015,
+        "n_obs": 12288,
+        "n_zero": 5174,
+        "zero_pct": 42.11
+      },
+      {
+        "year": 2016,
+        "n_obs": 12288,
+        "n_zero": 3236,
+        "zero_pct": 26.33
+      },
+      {
+        "year": 2017,
+        "n_obs": 9726,
+        "n_zero": 0,
+        "zero_pct": 0.0
+      },
+      {
+        "year": 2018,
+        "n_obs": 12078,
+        "n_zero": 1177,
+        "zero_pct": 9.74
+      },
+      {
+        "year": 2019,
+        "n_obs": 12114,
+        "n_zero": 603,
+        "zero_pct": 4.98
+      },
+      {
+        "year": 2020,
+        "n_obs": 919,
+        "n_zero": 2,
+        "zero_pct": 0.22
+      }
+    ],
+    "by_month": [
+      {
+        "month": 1,
+        "n_obs": 12785,
+        "n_zero": 5669,
+        "zero_pct": 44.34
+      },
+      {
+        "month": 2,
+        "n_obs": 12077,
+        "n_zero": 5931,
+        "zero_pct": 49.11
+      },
+      {
+        "month": 3,
+        "n_obs": 12072,
+        "n_zero": 5949,
+        "zero_pct": 49.28
+      },
+      {
+        "month": 4,
+        "n_obs": 12067,
+        "n_zero": 5569,
+        "zero_pct": 46.15
+      },
+      {
+        "month": 5,
+        "n_obs": 13090,
+        "n_zero": 6104,
+        "zero_pct": 46.63
+      },
+      {
+        "month": 6,
+        "n_obs": 13091,
+        "n_zero": 6241,
+        "zero_pct": 47.67
+      },
+      {
+        "month": 7,
+        "n_obs": 13098,
+        "n_zero": 6128,
+        "zero_pct": 46.79
+      },
+      {
+        "month": 8,
+        "n_obs": 13100,
+        "n_zero": 6152,
+        "zero_pct": 46.96
+      },
+      {
+        "month": 9,
+        "n_obs": 13100,
+        "n_zero": 6193,
+        "zero_pct": 47.27
+      },
+      {
+        "month": 10,
+        "n_obs": 13055,
+        "n_zero": 6401,
+        "zero_pct": 49.03
+      },
+      {
+        "month": 11,
+        "n_obs": 13040,
+        "n_zero": 5945,
+        "zero_pct": 45.59
+      },
+      {
+        "month": 12,
+        "n_obs": 13046,
+        "n_zero": 5991,
+        "zero_pct": 45.92
+      }
+    ],
+    "top_zero_nonzero_jump_examples": [
+      {
+        "station_id": "TSGWD_3133",
+        "district": "VIKARABAD",
+        "prev_ts": "2019-07-01",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2019-08-01",
+        "curr_wl_m": 68.25,
+        "abs_jump_m": 68.25
+      },
+      {
+        "station_id": "TSGWD_1716",
+        "district": "SIDDIPET",
+        "prev_ts": "2015-12-01",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2016-01-01",
+        "curr_wl_m": 62.05,
+        "abs_jump_m": 62.05
+      },
+      {
+        "station_id": "TSGWD_1716",
+        "district": "SIDDIPET",
+        "prev_ts": "2016-02-01",
+        "prev_wl_m": 62.05,
+        "curr_ts": "2016-03-01",
+        "curr_wl_m": 0.0,
+        "abs_jump_m": 62.05
+      },
+      {
+        "station_id": "TSGWD_1716",
+        "district": "SIDDIPET",
+        "prev_ts": "2015-05-01",
+        "prev_wl_m": 61.2,
+        "curr_ts": "2015-06-01",
+        "curr_wl_m": 0.0,
+        "abs_jump_m": 61.2
+      },
+      {
+        "station_id": "TSGWD_1716",
+        "district": "SIDDIPET",
+        "prev_ts": "2015-06-01",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2015-07-01",
+        "curr_wl_m": 61.1,
+        "abs_jump_m": 61.1
+      },
+      {
+        "station_id": "TSGWD_1716",
+        "district": "SIDDIPET",
+        "prev_ts": "2015-07-01",
+        "prev_wl_m": 61.1,
+        "curr_ts": "2015-08-01",
+        "curr_wl_m": 0.0,
+        "abs_jump_m": 61.1
+      },
+      {
+        "station_id": "TSGWD_1675",
+        "district": "SIDDIPET",
+        "prev_ts": "2015-06-01",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2015-07-01",
+        "curr_wl_m": 55.7,
+        "abs_jump_m": 55.7
+      },
+      {
+        "station_id": "TSGWD_3139",
+        "district": "VIKARABAD",
+        "prev_ts": "2018-07-18",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2018-08-18",
+        "curr_wl_m": 55.36,
+        "abs_jump_m": 55.36
+      },
+      {
+        "station_id": "TSGWD_3139",
+        "district": "VIKARABAD",
+        "prev_ts": "2018-08-18",
+        "prev_wl_m": 55.36,
+        "curr_ts": "2018-09-18",
+        "curr_wl_m": 0.0,
+        "abs_jump_m": 55.36
+      },
+      {
+        "station_id": "TSGWD_3139",
+        "district": "VIKARABAD",
+        "prev_ts": "2018-10-18",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2018-11-18",
+        "curr_wl_m": 54.55,
+        "abs_jump_m": 54.55
+      },
+      {
+        "station_id": "TSGWD_1675",
+        "district": "SIDDIPET",
+        "prev_ts": "2015-03-01",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2015-04-01",
+        "curr_wl_m": 54.15,
+        "abs_jump_m": 54.15
+      },
+      {
+        "station_id": "TSGWD_1675",
+        "district": "SIDDIPET",
+        "prev_ts": "2015-10-01",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2015-11-01",
+        "curr_wl_m": 51.85,
+        "abs_jump_m": 51.85
+      },
+      {
+        "station_id": "TSGWD_1678",
+        "district": "SIDDIPET",
+        "prev_ts": "2015-10-01",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2015-11-01",
+        "curr_wl_m": 50.88,
+        "abs_jump_m": 50.88
+      },
+      {
+        "station_id": "TSGWD_1678",
+        "district": "SIDDIPET",
+        "prev_ts": "2015-06-01",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2015-07-01",
+        "curr_wl_m": 50.66,
+        "abs_jump_m": 50.66
+      },
+      {
+        "station_id": "TSGWD_1441",
+        "district": "NALGONDA",
+        "prev_ts": "2016-04-01",
+        "prev_wl_m": 0.0,
+        "curr_ts": "2016-05-01",
+        "curr_wl_m": 49.57,
+        "abs_jump_m": 49.57
+      }
+    ]
+  },
+  "sign_investigation_metadata": {
+    "rl_msl_non_null_count": 0,
+    "raw_columns": [
+      "SlNo",
+      "Station",
+      "Agency",
+      "State LGD Code",
+      "State",
+      "District LGD Code",
+      "District",
+      "Tehsil",
+      "Block",
+      "Village",
+      "River",
+      "Basin",
+      "Tributary",
+      "Subtributary",
+      "SubSubtributary",
+      "Local River",
+      "Latitude",
+      "Longitude",
+      "RL_MSL",
+      "Data Acquisition Time",
+      "Groundwater Level Telemetry Quadridaily (meter)"
+    ],
+    "measurement_reference_documented": false,
+    "note": "RL_MSL is 100% null and column headers ('Groundwater Level Telemetry Quadridaily (meter)') do not specify whether readings are depth below ground level (positive or negative) or piezometric head relative to a local reference. Measurement convention remains UNVERIFIED and must be confirmed with the Telangana Ground Water Department."
+  },
+  "tsgwd_1155_detail": {
+    "n_obs": 405,
+    "first_5": [
+      {
+        "timestamp": "2020-09-29T13:58:00",
+        "water_level_m": 29.2
+      },
+      {
+        "timestamp": "2020-09-29T13:59:00",
+        "water_level_m": 29.1
+      },
+      {
+        "timestamp": "2020-09-29T14:00:00",
+        "water_level_m": 29.3
+      },
+      {
+        "timestamp": "2020-09-29T15:00:00",
+        "water_level_m": 29.0
+      },
+      {
+        "timestamp": "2020-09-29T21:00:00",
+        "water_level_m": 29.0
+      }
+    ],
+    "last_5": [
+      {
+        "timestamp": "2020-12-30T21:00:00",
+        "water_level_m": -5.335
+      },
+      {
+        "timestamp": "2020-12-31T03:00:00",
+        "water_level_m": -5.267
+      },
+      {
+        "timestamp": "2020-12-31T09:00:00",
+        "water_level_m": -13.312
+      },
+      {
+        "timestamp": "2020-12-31T15:00:00",
+        "water_level_m": -5.634
+      },
+      {
+        "timestamp": "2020-12-31T21:00:00",
+        "water_level_m": -5.406
+      }
+    ],
+    "major_transitions_or_sign_flips": [
+      {
+        "prev_ts": "2020-12-28T12:38:00",
+        "prev_wl_m": 29.0,
+        "curr_ts": "2020-12-28T12:58:00",
+        "curr_wl_m": -5.751,
+        "signed_change_m": -34.751
+      },
+      {
+        "prev_ts": "2020-12-29T03:00:00",
+        "prev_wl_m": -5.231,
+        "curr_ts": "2020-12-29T09:00:00",
+        "curr_wl_m": -12.419,
+        "signed_change_m": -7.188
+      },
+      {
+        "prev_ts": "2020-12-29T09:00:00",
+        "prev_wl_m": -12.419,
+        "curr_ts": "2020-12-29T15:00:00",
+        "curr_wl_m": -5.521,
+        "signed_change_m": 6.898
+      },
+      {
+        "prev_ts": "2020-12-31T03:00:00",
+        "prev_wl_m": -5.267,
+        "curr_ts": "2020-12-31T09:00:00",
+        "curr_wl_m": -13.312,
+        "signed_change_m": -8.045
+      },
+      {
+        "prev_ts": "2020-12-31T09:00:00",
+        "prev_wl_m": -13.312,
+        "curr_ts": "2020-12-31T15:00:00",
+        "curr_wl_m": -5.634,
+        "signed_change_m": 7.678
+      }
+    ]
+  },
+  "telemetry_sign_summary": {
+    "negative_only": 8,
+    "positive_or_zero_only": 6,
+    "mixed_sign": 1,
+    "all_zero": 1
+  },
+  "matching_stations_summary": {
+    "count": 16,
+    "all_districts_match": true,
+    "all_tehsils_match": true,
+    "max_coord_distance_km": 0.0,
+    "stations_with_date_span_overlap": 0,
+    "stations_with_shared_calendar_months": 0
+  },
+  "telemetry_sampling_summary": {
+    "regime_counts": {
+      "regular_6_hourly (5.75h-6.25h)": 3746,
+      "commissioning_or_sub_hourly (<1h)": 76,
+      "irregular_sub_6h (1h-5.75h)": 22,
+      "initial_observation": 16,
+      "large_gap (>24h)": 4,
+      "moderate_gap (6.25h-24h)": 1
+    },
+    "stations_lt_24_obs": 5,
+    "stations_insufficient_for_trend": 5,
+    "commissioning_sample_rows": [
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-09-29T13:59:00",
+        "water_level_m": 29.1,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-09-29T14:00:00",
+        "water_level_m": 29.3,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-11-11T12:05:00",
+        "water_level_m": 29.0,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-11-11T12:06:00",
+        "water_level_m": 29.0,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-11-11T12:07:00",
+        "water_level_m": 29.1,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-11-11T12:08:00",
+        "water_level_m": 28.9,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-11-11T12:09:00",
+        "water_level_m": 29.1,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-11-11T12:10:00",
+        "water_level_m": 29.0,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-11-11T12:11:00",
+        "water_level_m": 29.1,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-11-11T12:12:00",
+        "water_level_m": 29.1,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-11-11T12:13:00",
+        "water_level_m": 29.0,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-12-28T11:05:00",
+        "water_level_m": 28.9,
+        "dt_hours": 0.016666666666666666
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-12-28T11:13:00",
+        "water_level_m": 29.0,
+        "dt_hours": 0.13333333333333333
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-12-28T11:17:00",
+        "water_level_m": 29.0,
+        "dt_hours": 0.06666666666666667
+      },
+      {
+        "station_id": "TSGWD_1155",
+        "timestamp": "2020-12-28T11:52:00",
+        "water_level_m": 29.0,
+        "dt_hours": 0.5833333333333334
+      }
+    ],
+    "large_gap_events": [
+      {
+        "station_id": "TSGWD_1187",
+        "timestamp": "2006-03-05T03:00:00",
+        "water_level_m": 28.4,
+        "dt_hours": 54756.0
+      },
+      {
+        "station_id": "TSGWD_1187",
+        "timestamp": "2006-09-05T03:00:00",
+        "water_level_m": 28.5,
+        "dt_hours": 4398.0
+      },
+      {
+        "station_id": "TSGWD_1189",
+        "timestamp": "2020-11-19T15:00:00",
+        "water_level_m": -6.227,
+        "dt_hours": 750.0
+      },
+      {
+        "station_id": "TSGWD_1380",
+        "timestamp": "2020-10-20T14:00:00",
+        "water_level_m": -19.033,
+        "dt_hours": 1033.5
+      }
+    ]
+  },
+  "reliability_category_counts": {
+    "manual": {
+      "Suitable with caution": 882,
+      "Suitable for analysis": 133,
+      "Measurement convention unverified": 9
+    },
+    "telemetry": {
+      "Measurement convention unverified": 8,
+      "Insufficient data": 5,
+      "Suitable with caution": 3
+    }
+  }
+}

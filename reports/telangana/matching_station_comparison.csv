@@ -1,0 +1,17 @@
+station_id,manual_district,telemetry_district,district_match,tehsil_match,coord_distance_km,manual_n_obs,telemetry_n_obs,manual_date_range,telemetry_date_range,date_span_overlap,shared_months_count,shared_months,manual_range_m,manual_nonzero_range_m,telemetry_range_m,telemetry_sign
+TSGWD_1155,JANGAON,JANGAON,True,True,0.0,153,405,2007-05-01 to 2020-01-22,2020-09-29 to 2020-12-31,False,0,none,"[0.00, 25.32]","[5.35, 25.32]","[-13.312, 29.300]",mixed_sign
+TSGWD_1187,KAMAREDDY,KAMAREDDY,True,True,0.0,153,7,2007-05-01 to 2020-01-22,1999-12-05 to 2006-09-05,False,0,none,"[0.00, 30.37]","[13.42, 30.37]","[28.300, 28.500]",positive_or_zero
+TSGWD_1189,KAMAREDDY,KAMAREDDY,True,True,0.0,153,193,2007-05-01 to 2020-01-22,2020-10-14 to 2020-12-31,False,0,none,"[5.20, 20.04]","[5.20, 20.04]","[-7.568, -6.102]",negative_only
+TSGWD_1193,KAMAREDDY,KAMAREDDY,True,True,0.0,153,10,2007-05-01 to 2020-01-22,2020-12-29 to 2020-12-31,False,0,none,"[4.60, 23.33]","[4.60, 23.33]","[30.100, 30.200]",positive_or_zero
+TSGWD_1199,KAMAREDDY,KAMAREDDY,True,True,0.0,153,19,2007-05-01 to 2020-01-22,2020-12-28 to 2020-12-31,False,0,none,"[0.00, 27.14]","[6.51, 27.14]","[-9.945, -9.562]",negative_only
+TSGWD_1276,MAHABUBABAD,MAHABUBABAD,True,True,0.0,153,410,2007-05-01 to 2020-01-22,2020-09-21 to 2020-12-31,False,0,none,"[0.00, 9.01]","[3.41, 9.01]","[-3.461, -1.333]",negative_only
+TSGWD_1315,NARAYANPET,NARAYANPET,True,True,0.0,153,321,2007-05-01 to 2020-01-22,2020-10-13 to 2020-12-31,False,0,none,"[0.00, 17.43]","[8.31, 17.43]","[30.900, 31.300]",positive_or_zero
+TSGWD_1380,MEDCHAL,MEDCHAL,True,True,0.0,153,306,2007-05-01 to 2020-01-22,2020-09-07 to 2020-12-31,False,0,none,"[0.00, 25.15]","[14.13, 25.15]","[-21.812, -15.141]",negative_only
+TSGWD_1429,NAGARKURNOOL,NAGARKURNOOL,True,True,0.0,153,347,2007-05-01 to 2020-01-22,2020-10-09 to 2020-12-31,False,0,none,"[0.00, 20.15]","[5.36, 20.15]","[-3.203, -1.053]",negative_only
+TSGWD_1457,NALGONDA,NALGONDA,True,True,0.0,153,1,2007-05-01 to 2020-01-22,1999-11-30 to 1999-11-30,False,0,none,"[0.00, 13.29]","[4.25, 13.29]","[0.000, 0.000]",all_zero
+TSGWD_1483,NALGONDA,NALGONDA,True,True,0.0,153,149,2007-05-01 to 2020-01-22,2020-11-25 to 2020-12-31,False,0,none,"[0.00, 28.23]","[5.03, 28.23]","[-4.045, -2.999]",negative_only
+TSGWD_1667,SIDDIPET,SIDDIPET,True,True,0.0,153,1,2007-05-01 to 2020-01-22,2005-09-05 to 2005-09-05,False,0,none,"[0.00, 15.85]","[2.48, 15.85]","[7.863, 7.863]",positive_or_zero
+TSGWD_1778,SURYAPET,SURYAPET,True,True,0.0,153,406,2007-05-01 to 2020-01-22,2020-09-22 to 2020-12-31,False,0,none,"[0.00, 17.42]","[1.78, 17.42]","[30.900, 31.400]",positive_or_zero
+TSGWD_3080,KHAMMAM,KHAMMAM,True,True,0.0,140,428,2007-05-01 to 2020-01-22,2020-09-16 to 2020-12-31,False,0,none,"[0.00, 20.45]","[2.85, 20.45]","[30.300, 30.900]",positive_or_zero
+TSGWD_3142,NALGONDA,NALGONDA,True,True,0.0,153,433,2007-05-01 to 2020-01-22,2020-09-15 to 2020-12-31,False,0,none,"[0.00, 22.01]","[10.18, 22.01]","[-17.134, -7.726]",negative_only
+TSGWD_4005,KHAMMAM,KHAMMAM,True,True,0.0,140,429,2007-05-01 to 2020-01-22,2020-09-16 to 2020-12-31,False,0,none,"[0.00, 9.31]","[1.47, 9.31]","[-1.677, -0.228]",negative_only

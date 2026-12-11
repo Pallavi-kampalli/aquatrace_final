@@ -1,0 +1,19 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Large datasets
+data/raw/well_monitoring.csv
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+.idea/
