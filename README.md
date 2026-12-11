@@ -6,7 +6,7 @@
 
 ## 1. Project Objective
 
-AQUATRACE is an end-to-end synthetic data generation and machine learning pipeline designed for monitoring registered borewells across hypothetical regions of Telangana, India. It addresses four core analytical tasks:
+AQUATRACE is an end-to-end machine learning pipeline designed for monitoring registered borewells across regions of Telangana, India. It addresses four core analytical tasks:
 
 1. **Per-Well Behavioral Fingerprinting & Anomaly Detection (Task A):** Learn each borewell's independent operating signature from normal behaviour and detect localized deviations without relying on one global threshold.
 2. **Regional vs. Localized Context Disambiguation (Task B):** Distinguish broad seasonal or regional groundwater decline (shared across nearby peer wells) from isolated local extraction anomalies, with cautious abstention (`INSUFFICIENT_EVIDENCE`) when peer coverage or sensor health is inadequate.

@@ -1,0 +1,1025 @@
+station_id,district,n_obs,n_zero,n_neg,has_coords,eligible,exclusion_reasons
+TSGWD_1001,ADILABAD,153,0,0,True,True,none
+TSGWD_1002,ADILABAD,153,1,0,True,False,exact_zeros=1
+TSGWD_1003,ADILABAD,153,86,0,True,False,exact_zeros=86
+TSGWD_1004,ADILABAD,150,97,0,True,False,exact_zeros=97
+TSGWD_1005,ADILABAD,153,86,0,True,False,exact_zeros=86
+TSGWD_1006,ADILABAD,151,106,0,True,False,exact_zeros=106
+TSGWD_1007,ADILABAD,153,5,0,True,False,exact_zeros=5
+TSGWD_1008,ADILABAD,153,86,0,True,False,exact_zeros=86
+TSGWD_1009,ADILABAD,153,0,0,True,True,none
+TSGWD_1010,ADILABAD,153,17,0,True,False,exact_zeros=17
+TSGWD_1011,ADILABAD,153,9,0,True,False,exact_zeros=9
+TSGWD_1012,ADILABAD,153,86,0,True,False,exact_zeros=86
+TSGWD_1013,ADILABAD,153,8,0,True,False,exact_zeros=8
+TSGWD_1014,ADILABAD,153,9,0,True,False,exact_zeros=9
+TSGWD_1015,ADILABAD,153,0,0,True,True,none
+TSGWD_1020,BHADRADRI,152,113,0,True,False,exact_zeros=113
+TSGWD_1021,BHADRADRI,153,1,0,True,False,exact_zeros=1
+TSGWD_1022,BHADRADRI,153,13,0,True,False,exact_zeros=13
+TSGWD_1023,BHADRADRI,153,0,0,True,True,none
+TSGWD_1024,BHADRADRI,153,113,0,True,False,exact_zeros=113
+TSGWD_1025,BHADRADRI,153,0,0,True,True,none
+TSGWD_1026,BHADRADRI,153,0,0,True,True,none
+TSGWD_1027,BHADRADRI,153,113,0,True,False,exact_zeros=113
+TSGWD_1028,BHADRADRI,153,113,0,True,False,exact_zeros=113
+TSGWD_1029,BHADRADRI,153,113,0,True,False,exact_zeros=113
+TSGWD_1030,BHADRADRI,153,0,0,True,True,none
+TSGWD_1031,BHADRADRI,153,113,0,True,False,exact_zeros=113
+TSGWD_1032,BHADRADRI,153,0,0,True,True,none
+TSGWD_1033,BHADRADRI,153,114,0,True,False,exact_zeros=114
+TSGWD_1034,BHADRADRI,153,114,0,True,False,exact_zeros=114
+TSGWD_1035,BHADRADRI,153,113,0,True,False,exact_zeros=113
+TSGWD_1036,BHADRADRI,153,113,0,True,False,exact_zeros=113
+TSGWD_1037,BHADRADRI,153,113,0,True,False,exact_zeros=113
+TSGWD_1038,BHADRADRI,153,0,0,True,True,none
+TSGWD_1039,BHADRADRI,153,113,0,True,False,exact_zeros=113
+TSGWD_1040,BHADRADRI,153,0,0,True,True,none
+TSGWD_1041,BHADRADRI,153,8,0,True,False,exact_zeros=8
+TSGWD_1042,BHADRADRI,153,112,0,True,False,exact_zeros=112
+TSGWD_1043,BHUPALPALLY,153,98,0,True,False,exact_zeros=98
+TSGWD_1044,BHUPALPALLY,153,98,0,True,False,exact_zeros=98
+TSGWD_1045,BHUPALPALLY,153,98,0,True,False,exact_zeros=98
+TSGWD_1046,BHUPALPALLY,153,98,0,True,False,exact_zeros=98
+TSGWD_1047,BHUPALPALLY,153,98,0,True,False,exact_zeros=98
+TSGWD_1048,MULUGU,153,0,0,True,True,none
+TSGWD_1049,BHUPALPALLY,153,0,0,True,True,none
+TSGWD_1050,BHUPALPALLY,153,98,0,True,False,exact_zeros=98
+TSGWD_1051,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1052,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1053,MULUGU,153,99,0,True,False,exact_zeros=99
+TSGWD_1054,BHUPALPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1055,BHUPALPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1056,BHUPALPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1057,BHUPALPALLY,153,18,0,True,False,exact_zeros=18
+TSGWD_1058,BHUPALPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1059,BHUPALPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1060,BHUPALPALLY,153,5,0,True,False,exact_zeros=5
+TSGWD_1061,BHUPALPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1062,BHUPALPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1063,BHUPALPALLY,153,1,0,True,False,exact_zeros=1
+TSGWD_1064,BHUPALPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1065,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1066,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1067,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1068,BHUPALPALLY,153,0,0,True,True,none
+TSGWD_1069,BHUPALPALLY,153,98,0,True,False,exact_zeros=98
+TSGWD_1070,MULUGU,153,0,0,True,True,none
+TSGWD_1071,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1072,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1073,BHUPALPALLY,153,97,0,True,False,exact_zeros=97
+TSGWD_1074,BHUPALPALLY,153,97,0,True,False,exact_zeros=97
+TSGWD_1075,BHUPALPALLY,143,100,0,True,False,exact_zeros=100
+TSGWD_1076,BHUPALPALLY,153,98,0,True,False,exact_zeros=98
+TSGWD_1077,BHUPALPALLY,153,0,0,True,True,none
+TSGWD_1078,MULUGU,153,99,0,True,False,exact_zeros=99
+TSGWD_1079,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1080,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1081,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1082,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1083,BHUPALPALLY,153,98,0,True,False,exact_zeros=98
+TSGWD_1084,MULUGU,153,98,0,True,False,exact_zeros=98
+TSGWD_1086,MULUGU,140,4,0,True,False,exact_zeros=4
+TSGWD_1087,HYDERABAD,152,3,0,True,False,exact_zeros=3
+TSGWD_1088,HYDERABAD,152,1,0,True,False,exact_zeros=1
+TSGWD_1089,HYDERABAD,152,3,0,True,False,exact_zeros=3
+TSGWD_1090,HYDERABAD,152,1,0,True,False,exact_zeros=1
+TSGWD_1091,HYDERABAD,152,24,0,True,False,exact_zeros=24
+TSGWD_1092,HYDERABAD,152,6,0,True,False,exact_zeros=6
+TSGWD_1093,HYDERABAD,150,21,0,True,False,exact_zeros=21
+TSGWD_1094,HYDERABAD,146,88,0,True,False,exact_zeros=88
+TSGWD_1095,HYDERABAD,152,11,0,True,False,exact_zeros=11
+TSGWD_1096,HYDERABAD,151,73,0,True,False,exact_zeros=73
+TSGWD_1097,HYDERABAD,152,1,0,True,False,exact_zeros=1
+TSGWD_1098,HYDERABAD,152,2,0,True,False,exact_zeros=2
+TSGWD_1099,HYDERABAD,145,120,0,True,False,exact_zeros=120
+TSGWD_1101,JAGITYAL,153,97,0,True,False,exact_zeros=97
+TSGWD_1102,JAGITYAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1103,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1104,JAGITYAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1105,JAGITYAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1106,JAGITYAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1107,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1108,JAGITYAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1109,JAGITYAL,153,21,0,True,False,exact_zeros=21
+TSGWD_1110,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1111,JAGITYAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1112,JAGITYAL,153,2,0,True,False,exact_zeros=2
+TSGWD_1113,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1114,JAGITYAL,153,2,0,True,False,exact_zeros=2
+TSGWD_1115,JAGITYAL,153,12,0,False,False,exact_zeros=12; missing_coordinates
+TSGWD_1116,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1117,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1118,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1119,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1120,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1121,JAGITYAL,153,20,0,True,False,exact_zeros=20
+TSGWD_1122,JAGITYAL,153,2,0,True,False,exact_zeros=2
+TSGWD_1123,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1124,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1125,JAGITYAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1126,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1127,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1128,JAGITYAL,153,3,0,True,False,exact_zeros=3
+TSGWD_1129,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1130,JAGITYAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1131,JAGITYAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1132,JANGAON,153,0,0,True,True,none
+TSGWD_1133,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1134,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1135,JANGAON,153,0,0,True,True,none
+TSGWD_1136,JANGAON,152,99,0,True,False,exact_zeros=99
+TSGWD_1137,JANGAON,148,111,0,True,False,exact_zeros=111
+TSGWD_1138,JANGAON,153,7,0,True,False,exact_zeros=7
+TSGWD_1139,JANGAON,153,111,0,True,False,exact_zeros=111
+TSGWD_1140,YADADRI,153,99,0,True,False,exact_zeros=99
+TSGWD_1142,YADADRI,153,99,0,True,False,exact_zeros=99
+TSGWD_1143,YADADRI,153,100,0,True,False,exact_zeros=100
+TSGWD_1144,JANGAON,153,0,0,True,True,none
+TSGWD_1145,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1146,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1147,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1148,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1149,JANGAON,153,0,0,True,True,none
+TSGWD_1150,JANGAON,153,0,0,True,True,none
+TSGWD_1151,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1152,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1153,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1154,JANGAON,153,0,0,True,True,none
+TSGWD_1155,JANGAON,153,112,0,True,False,exact_zeros=112
+TSGWD_1156,JANGAON,153,111,0,True,False,exact_zeros=111
+TSGWD_1157,JANGAON,153,0,0,True,True,none
+TSGWD_1158,JANGAON,153,99,0,True,False,exact_zeros=99
+TSGWD_1159,JANGAON,152,0,0,True,True,none
+TSGWD_1160,JOGULAMBA(GADWAL),153,2,0,True,False,exact_zeros=2
+TSGWD_1161,JOGULAMBA(GADWAL),153,4,0,True,False,exact_zeros=4
+TSGWD_1162,JOGULAMBA(GADWAL),150,3,0,True,False,exact_zeros=3
+TSGWD_1163,JOGULAMBA(GADWAL),153,96,0,True,False,exact_zeros=96
+TSGWD_1164,JOGULAMBA(GADWAL),153,1,0,True,False,exact_zeros=1
+TSGWD_1165,JOGULAMBA(GADWAL),153,2,0,True,False,exact_zeros=2
+TSGWD_1166,JOGULAMBA(GADWAL),153,96,0,True,False,exact_zeros=96
+TSGWD_1167,JOGULAMBA(GADWAL),136,120,0,True,False,exact_zeros=120
+TSGWD_1168,JOGULAMBA(GADWAL),148,12,0,True,False,exact_zeros=12
+TSGWD_1169,JOGULAMBA(GADWAL),153,96,0,True,False,exact_zeros=96
+TSGWD_1170,JOGULAMBA(GADWAL),153,1,0,True,False,exact_zeros=1
+TSGWD_1171,JOGULAMBA(GADWAL),153,1,0,True,False,exact_zeros=1
+TSGWD_1172,JOGULAMBA(GADWAL),153,1,0,True,False,exact_zeros=1
+TSGWD_1173,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1174,KAMAREDDY,153,48,0,True,False,exact_zeros=48
+TSGWD_1175,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1176,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1177,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1178,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1179,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1180,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1181,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1182,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1183,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1184,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1185,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1186,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1187,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1188,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1189,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1190,KAMAREDDY,153,50,0,True,False,exact_zeros=50
+TSGWD_1191,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1192,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1193,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1194,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1195,KAMAREDDY,153,48,0,True,False,exact_zeros=48
+TSGWD_1196,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1197,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1198,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1199,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1200,KAMAREDDY,153,48,0,True,False,exact_zeros=48
+TSGWD_1201,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1202,KAMAREDDY,153,3,0,True,False,exact_zeros=3
+TSGWD_1203,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1204,KAMAREDDY,153,106,0,True,False,exact_zeros=106
+TSGWD_1205,KAMAREDDY,153,0,0,True,True,none
+TSGWD_1206,KAMAREDDY,136,80,0,True,False,exact_zeros=80
+TSGWD_1207,KARIMNAGAR,137,26,0,True,False,exact_zeros=26
+TSGWD_1208,KARIMNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1209,KARIMNAGAR,153,114,0,True,False,exact_zeros=114
+TSGWD_1210,KARIMNAGAR,153,1,0,True,False,exact_zeros=1
+TSGWD_1211,KARIMNAGAR,152,41,0,True,False,exact_zeros=41
+TSGWD_1212,KARIMNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1213,KARIMNAGAR,153,1,0,True,False,exact_zeros=1
+TSGWD_1214,KARIMNAGAR,153,110,0,True,False,exact_zeros=110
+TSGWD_1215,KARIMNAGAR,153,3,0,True,False,exact_zeros=3
+TSGWD_1216,KARIMNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1217,KARIMNAGAR,153,13,0,True,False,exact_zeros=13
+TSGWD_1218,KARIMNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1219,KARIMNAGAR,153,2,0,True,False,exact_zeros=2
+TSGWD_1220,KARIMNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1221,KARIMNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1222,KARIMNAGAR,153,1,0,True,False,exact_zeros=1
+TSGWD_1223,KARIMNAGAR,153,1,0,True,False,exact_zeros=1
+TSGWD_1224,KARIMNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1225,KARIMNAGAR,153,1,0,True,False,exact_zeros=1
+TSGWD_1226,KHAMMAM,153,0,0,True,True,none
+TSGWD_1227,KHAMMAM,153,0,0,True,True,none
+TSGWD_1228,KHAMMAM,153,0,0,True,True,none
+TSGWD_1229,KHAMMAM,153,0,0,True,True,none
+TSGWD_1230,KHAMMAM,153,8,0,True,False,exact_zeros=8
+TSGWD_1231,KHAMMAM,153,7,0,True,False,exact_zeros=7
+TSGWD_1232,KHAMMAM,153,0,0,True,True,none
+TSGWD_1233,KHAMMAM,153,0,0,True,True,none
+TSGWD_1234,KHAMMAM,153,0,0,True,True,none
+TSGWD_1235,KHAMMAM,153,0,0,True,True,none
+TSGWD_1236,KHAMMAM,153,0,0,True,True,none
+TSGWD_1237,KHAMMAM,153,8,0,True,False,exact_zeros=8
+TSGWD_1238,KHAMMAM,153,1,0,True,False,exact_zeros=1
+TSGWD_1239,KHAMMAM,153,1,0,True,False,exact_zeros=1
+TSGWD_1240,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_1241,KHAMMAM,136,121,0,True,False,exact_zeros=121
+TSGWD_1243,KUMURAM BHEEM,153,0,0,True,True,none
+TSGWD_1244,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1245,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1246,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1247,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1248,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1249,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1250,KUMURAM BHEEM,153,0,0,True,True,none
+TSGWD_1251,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1252,KUMURAM BHEEM,153,16,0,True,False,exact_zeros=16
+TSGWD_1253,KUMURAM BHEEM,153,3,0,True,False,exact_zeros=3
+TSGWD_1254,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1255,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1256,KUMURAM BHEEM,153,0,0,True,True,none
+TSGWD_1257,KUMURAM BHEEM,148,119,3,True,False,exact_zeros=119; negative_values=3
+TSGWD_1258,KUMURAM BHEEM,153,99,0,True,False,exact_zeros=99
+TSGWD_1259,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1260,KUMURAM BHEEM,153,0,0,True,True,none
+TSGWD_1261,KUMURAM BHEEM,153,89,0,True,False,exact_zeros=89
+TSGWD_1262,KUMURAM BHEEM,153,87,0,True,False,exact_zeros=87
+TSGWD_1263,MAHABUBABAD,153,2,0,True,False,exact_zeros=2
+TSGWD_1264,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1265,MAHABUBABAD,153,0,0,True,True,none
+TSGWD_1266,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1267,MAHABUBABAD,153,0,0,True,True,none
+TSGWD_1268,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1269,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1270,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1271,MAHABUBABAD,153,0,0,True,True,none
+TSGWD_1272,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1273,MAHABUBABAD,153,0,0,True,True,none
+TSGWD_1274,MAHABUBABAD,153,0,0,True,True,none
+TSGWD_1275,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1276,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1277,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1278,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1279,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1280,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1281,MAHABUBABAD,153,0,0,True,True,none
+TSGWD_1282,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1283,MAHABUBABAD,153,0,0,True,True,none
+TSGWD_1284,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1285,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1286,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1287,MAHABUBABAD,153,0,0,True,True,none
+TSGWD_1288,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1289,MAHABUBABAD,153,108,0,True,False,exact_zeros=108
+TSGWD_1290,MAHABUBABAD,153,100,0,True,False,exact_zeros=100
+TSGWD_1291,MAHABUBABAD,153,0,0,True,True,none
+TSGWD_1292,MAHBUBNAGAR,153,2,0,True,False,exact_zeros=2
+TSGWD_1293,MAHBUBNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1294,MAHBUBNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1295,MAHBUBNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1296,MAHBUBNAGAR,153,4,0,True,False,exact_zeros=4
+TSGWD_1297,MAHBUBNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1298,NARAYANPET,145,106,0,True,False,exact_zeros=106
+TSGWD_1299,MAHBUBNAGAR,140,123,0,True,False,exact_zeros=123
+TSGWD_1300,MAHBUBNAGAR,153,2,0,True,False,exact_zeros=2
+TSGWD_1301,MAHBUBNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1302,MAHBUBNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1303,MAHBUBNAGAR,153,110,0,True,False,exact_zeros=110
+TSGWD_1304,MAHBUBNAGAR,153,2,0,True,False,exact_zeros=2
+TSGWD_1305,MAHBUBNAGAR,153,1,0,True,False,exact_zeros=1
+TSGWD_1306,MAHBUBNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1307,MAHBUBNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1308,MAHBUBNAGAR,140,38,0,True,False,exact_zeros=38
+TSGWD_1309,NARAYANPET,153,3,0,True,False,exact_zeros=3
+TSGWD_1310,NARAYANPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1311,NARAYANPET,140,64,0,True,False,exact_zeros=64
+TSGWD_1312,MAHBUBNAGAR,153,96,0,True,False,exact_zeros=96
+TSGWD_1313,MAHBUBNAGAR,151,2,0,True,False,exact_zeros=2
+TSGWD_1314,NARAYANPET,153,2,0,True,False,exact_zeros=2
+TSGWD_1315,NARAYANPET,153,3,0,True,False,exact_zeros=3
+TSGWD_1316,MAHBUBNAGAR,153,1,0,True,False,exact_zeros=1
+TSGWD_1317,MAHBUBNAGAR,140,20,0,True,False,exact_zeros=20
+TSGWD_1318,NARAYANPET,145,104,0,True,False,exact_zeros=104
+TSGWD_1319,NARAYANPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1320,NARAYANPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1321,NARAYANPET,153,3,0,True,False,exact_zeros=3
+TSGWD_1322,NARAYANPET,153,2,0,True,False,exact_zeros=2
+TSGWD_1323,MAHBUBNAGAR,153,2,0,True,False,exact_zeros=2
+TSGWD_1324,MAHBUBNAGAR,153,2,0,True,False,exact_zeros=2
+TSGWD_1325,NARAYANPET,146,111,0,True,False,exact_zeros=111
+TSGWD_1326,NARAYANPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1327,NARAYANPET,153,3,0,True,False,exact_zeros=3
+TSGWD_1328,MAHBUBNAGAR,136,85,0,True,False,exact_zeros=85
+TSGWD_1329,MANCHERIAL,153,0,0,True,True,none
+TSGWD_1330,MANCHERIAL,153,95,0,True,False,exact_zeros=95
+TSGWD_1331,MANCHERIAL,153,0,0,True,True,none
+TSGWD_1332,MANCHERIAL,153,87,0,True,False,exact_zeros=87
+TSGWD_1333,MANCHERIAL,153,87,0,True,False,exact_zeros=87
+TSGWD_1334,MANCHERIAL,153,87,0,True,False,exact_zeros=87
+TSGWD_1335,MANCHERIAL,153,0,0,True,True,none
+TSGWD_1336,MANCHERIAL,153,87,0,True,False,exact_zeros=87
+TSGWD_1337,MANCHERIAL,153,96,0,True,False,exact_zeros=96
+TSGWD_1338,MANCHERIAL,140,140,0,True,False,exact_zeros=140
+TSGWD_1339,MANCHERIAL,153,87,0,True,False,exact_zeros=87
+TSGWD_1340,MANCHERIAL,153,87,0,True,False,exact_zeros=87
+TSGWD_1341,MANCHERIAL,153,0,0,True,True,none
+TSGWD_1342,MANCHERIAL,153,88,0,True,False,exact_zeros=88
+TSGWD_1343,MANCHERIAL,153,87,0,True,False,exact_zeros=87
+TSGWD_1344,MANCHERIAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1345,MANCHERIAL,153,0,0,True,True,none
+TSGWD_1346,MANCHERIAL,153,88,0,True,False,exact_zeros=88
+TSGWD_1347,MEDAK,152,96,0,True,False,exact_zeros=96
+TSGWD_1348,MEDAK,152,0,0,True,True,none
+TSGWD_1349,MEDAK,152,96,0,True,False,exact_zeros=96
+TSGWD_1350,MEDAK,152,96,0,True,False,exact_zeros=96
+TSGWD_1351,MEDAK,152,114,0,True,False,exact_zeros=114
+TSGWD_1352,MEDAK,152,99,0,True,False,exact_zeros=99
+TSGWD_1353,MEDAK,152,10,0,True,False,exact_zeros=10
+TSGWD_1354,MEDAK,152,1,0,True,False,exact_zeros=1
+TSGWD_1355,MEDAK,152,96,0,True,False,exact_zeros=96
+TSGWD_1356,MEDAK,152,0,0,True,True,none
+TSGWD_1357,MEDAK,152,96,0,True,False,exact_zeros=96
+TSGWD_1358,MEDAK,152,96,0,True,False,exact_zeros=96
+TSGWD_1359,MEDAK,152,1,0,True,False,exact_zeros=1
+TSGWD_1360,MEDAK,152,13,0,True,False,exact_zeros=13
+TSGWD_1361,MEDAK,152,0,0,True,True,none
+TSGWD_1362,MEDAK,152,0,0,True,True,none
+TSGWD_1363,MEDAK,152,106,0,True,False,exact_zeros=106
+TSGWD_1364,MEDAK,152,1,0,True,False,exact_zeros=1
+TSGWD_1365,MEDAK,152,97,0,True,False,exact_zeros=97
+TSGWD_1366,MEDAK,152,0,0,True,True,none
+TSGWD_1367,MEDAK,152,96,0,True,False,exact_zeros=96
+TSGWD_1368,MEDAK,152,38,0,True,False,exact_zeros=38
+TSGWD_1369,MEDAK,152,99,0,True,False,exact_zeros=99
+TSGWD_1370,MEDAK,152,96,0,True,False,exact_zeros=96
+TSGWD_1371,MEDAK,152,96,0,True,False,exact_zeros=96
+TSGWD_1372,MEDAK,136,43,0,True,False,exact_zeros=43
+TSGWD_1373,MEDAK,136,53,0,True,False,exact_zeros=53
+TSGWD_1374,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1375,MEDCHAL,152,106,0,True,False,exact_zeros=106
+TSGWD_1376,MEDCHAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1377,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1378,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1379,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1380,MEDCHAL,153,110,0,True,False,exact_zeros=110
+TSGWD_1381,MEDCHAL,153,109,0,True,False,exact_zeros=109
+TSGWD_1382,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1383,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1384,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1385,MEDCHAL,151,21,0,True,False,exact_zeros=21
+TSGWD_1386,MEDCHAL,149,131,0,True,False,exact_zeros=131
+TSGWD_1387,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1388,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1389,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1390,MEDCHAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1391,MEDCHAL,137,136,0,True,False,exact_zeros=136
+TSGWD_1392,MEDCHAL,153,14,0,True,False,exact_zeros=14
+TSGWD_1393,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1394,MEDCHAL,137,134,0,True,False,exact_zeros=134
+TSGWD_1395,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1396,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1397,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1398,MEDCHAL,149,12,0,True,False,exact_zeros=12
+TSGWD_1399,MEDCHAL,153,114,0,True,False,exact_zeros=114
+TSGWD_1400,MEDCHAL,153,112,0,True,False,exact_zeros=112
+TSGWD_1401,MEDCHAL,153,25,0,True,False,exact_zeros=25
+TSGWD_1402,MEDCHAL,153,106,0,True,False,exact_zeros=106
+TSGWD_1403,MEDCHAL,136,136,0,True,False,exact_zeros=136
+TSGWD_1404,MEDCHAL,153,35,0,True,False,exact_zeros=35
+TSGWD_1405,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1406,NAGARKURNOOL,153,2,0,True,False,exact_zeros=2
+TSGWD_1407,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1408,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1409,NAGARKURNOOL,136,136,0,True,False,exact_zeros=136
+TSGWD_1410,NAGARKURNOOL,153,1,0,True,False,exact_zeros=1
+TSGWD_1411,NAGARKURNOOL,143,120,0,True,False,exact_zeros=120
+TSGWD_1412,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1413,NAGARKURNOOL,153,2,0,True,False,exact_zeros=2
+TSGWD_1414,NAGARKURNOOL,153,1,0,True,False,exact_zeros=1
+TSGWD_1415,NAGARKURNOOL,149,112,0,True,False,exact_zeros=112
+TSGWD_1416,NAGARKURNOOL,149,114,0,True,False,exact_zeros=114
+TSGWD_1417,NAGARKURNOOL,153,2,0,True,False,exact_zeros=2
+TSGWD_1418,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1419,NAGARKURNOOL,153,2,0,True,False,exact_zeros=2
+TSGWD_1420,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1421,NAGARKURNOOL,153,101,0,True,False,exact_zeros=101
+TSGWD_1422,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1423,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1424,NAGARKURNOOL,153,1,0,True,False,exact_zeros=1
+TSGWD_1425,NAGARKURNOOL,136,129,0,True,False,exact_zeros=129
+TSGWD_1426,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1427,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1428,NAGARKURNOOL,153,2,0,True,False,exact_zeros=2
+TSGWD_1429,NAGARKURNOOL,153,1,0,True,False,exact_zeros=1
+TSGWD_1430,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1431,NAGARKURNOOL,153,3,0,True,False,exact_zeros=3
+TSGWD_1432,NAGARKURNOOL,153,96,0,True,False,exact_zeros=96
+TSGWD_1433,NAGARKURNOOL,153,1,0,True,False,exact_zeros=1
+TSGWD_1434,NALGONDA,153,101,0,True,False,exact_zeros=101
+TSGWD_1435,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1436,NALGONDA,153,48,0,True,False,exact_zeros=48
+TSGWD_1437,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1438,NALGONDA,153,100,0,True,False,exact_zeros=100
+TSGWD_1439,NALGONDA,153,100,0,True,False,exact_zeros=100
+TSGWD_1440,NALGONDA,153,0,0,True,True,none
+TSGWD_1441,NALGONDA,153,99,0,True,False,exact_zeros=99
+TSGWD_1442,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1443,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1444,NALGONDA,136,136,0,True,False,exact_zeros=136
+TSGWD_1446,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1447,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1448,NALGONDA,136,108,0,True,False,exact_zeros=108
+TSGWD_1449,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1450,NALGONDA,153,110,0,True,False,exact_zeros=110
+TSGWD_1451,NALGONDA,153,96,0,False,False,exact_zeros=96; missing_coordinates
+TSGWD_1452,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1453,NALGONDA,136,123,0,True,False,exact_zeros=123
+TSGWD_1454,NALGONDA,149,124,0,True,False,exact_zeros=124
+TSGWD_1455,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1456,NALGONDA,149,5,0,True,False,exact_zeros=5
+TSGWD_1457,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1458,NALGONDA,151,100,0,False,False,exact_zeros=100; missing_coordinates
+TSGWD_1459,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1460,NALGONDA,149,102,0,True,False,exact_zeros=102
+TSGWD_1461,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1462,NALGONDA,153,48,0,True,False,exact_zeros=48
+TSGWD_1463,NALGONDA,153,48,0,True,False,exact_zeros=48
+TSGWD_1464,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1465,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1466,NALGONDA,152,48,0,True,False,exact_zeros=48
+TSGWD_1467,NALGONDA,153,49,0,True,False,exact_zeros=49
+TSGWD_1468,NALGONDA,152,97,0,True,False,exact_zeros=97
+TSGWD_1469,NALGONDA,153,2,0,True,False,exact_zeros=2
+TSGWD_1470,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1471,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1472,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1473,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1474,NALGONDA,149,96,0,True,False,exact_zeros=96
+TSGWD_1475,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1476,NALGONDA,149,10,0,True,False,exact_zeros=10
+TSGWD_1477,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1478,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1479,NALGONDA,140,123,0,True,False,exact_zeros=123
+TSGWD_1480,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1481,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1482,NALGONDA,153,98,0,True,False,exact_zeros=98
+TSGWD_1483,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1484,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1485,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1486,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1487,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1488,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1489,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1490,NALGONDA,137,128,0,True,False,exact_zeros=128
+TSGWD_1491,NALGONDA,152,97,0,True,False,exact_zeros=97
+TSGWD_1492,NALGONDA,152,96,0,True,False,exact_zeros=96
+TSGWD_1493,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1494,NALGONDA,153,49,0,True,False,exact_zeros=49
+TSGWD_1495,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1496,NALGONDA,152,96,0,True,False,exact_zeros=96
+TSGWD_1497,NALGONDA,153,3,0,True,False,exact_zeros=3
+TSGWD_1498,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1499,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1500,NALGONDA,153,48,0,True,False,exact_zeros=48
+TSGWD_1501,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1502,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1503,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1504,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1505,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1506,NALGONDA,153,98,0,True,False,exact_zeros=98
+TSGWD_1507,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1508,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1509,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1510,NALGONDA,153,98,0,True,False,exact_zeros=98
+TSGWD_1511,NALGONDA,152,101,0,True,False,exact_zeros=101
+TSGWD_1512,NALGONDA,153,0,0,True,True,none
+TSGWD_1513,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1514,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1515,NALGONDA,153,100,0,True,False,exact_zeros=100
+TSGWD_1516,NALGONDA,153,96,0,True,False,exact_zeros=96
+TSGWD_1517,NALGONDA,152,96,0,True,False,exact_zeros=96
+TSGWD_1518,NALGONDA,136,38,0,False,False,exact_zeros=38; missing_coordinates
+TSGWD_1519,NALGONDA,136,38,0,True,False,exact_zeros=38
+TSGWD_1520,NALGONDA,136,38,0,False,False,exact_zeros=38; missing_coordinates
+TSGWD_1521,NALGONDA,136,37,0,True,False,exact_zeros=37
+TSGWD_1522,NIRMAL,153,89,0,True,False,exact_zeros=89
+TSGWD_1523,NIRMAL,153,0,0,True,True,none
+TSGWD_1524,NIRMAL,153,0,0,True,True,none
+TSGWD_1525,NIRMAL,153,0,0,True,True,none
+TSGWD_1526,NIRMAL,153,0,0,True,True,none
+TSGWD_1527,NIRMAL,153,0,0,True,True,none
+TSGWD_1528,NIRMAL,153,0,0,True,True,none
+TSGWD_1529,NIRMAL,153,0,0,True,True,none
+TSGWD_1530,NIRMAL,153,88,0,True,False,exact_zeros=88
+TSGWD_1531,NIRMAL,153,0,0,True,True,none
+TSGWD_1532,NIRMAL,153,88,0,True,False,exact_zeros=88
+TSGWD_1533,NIRMAL,153,88,0,True,False,exact_zeros=88
+TSGWD_1534,NIRMAL,153,0,0,True,True,none
+TSGWD_1535,NIRMAL,153,88,0,True,False,exact_zeros=88
+TSGWD_1536,NIRMAL,153,0,0,True,True,none
+TSGWD_1537,NIRMAL,153,88,0,True,False,exact_zeros=88
+TSGWD_1538,NIRMAL,153,1,0,True,False,exact_zeros=1
+TSGWD_1541,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1542,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1543,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1544,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1545,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1546,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1547,NIZAMABAD,153,2,0,True,False,exact_zeros=2
+TSGWD_1548,NIZAMABAD,153,1,0,True,False,exact_zeros=1
+TSGWD_1549,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1550,NIZAMABAD,153,3,0,True,False,exact_zeros=3
+TSGWD_1551,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1552,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1553,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1554,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1555,NIZAMABAD,151,0,0,True,True,none
+TSGWD_1556,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1557,NIZAMABAD,152,3,0,True,False,exact_zeros=3
+TSGWD_1558,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1559,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1560,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1561,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1562,NIZAMABAD,153,0,0,True,True,none
+TSGWD_1563,NIZAMABAD,153,51,0,True,False,exact_zeros=51
+TSGWD_1564,NIZAMABAD,153,3,0,True,False,exact_zeros=3
+TSGWD_1565,NIZAMABAD,136,23,0,True,False,exact_zeros=23
+TSGWD_1566,NIZAMABAD,136,80,0,True,False,exact_zeros=80
+TSGWD_1567,NIZAMABAD,136,77,0,True,False,exact_zeros=77
+TSGWD_1568,NIZAMABAD,136,81,0,True,False,exact_zeros=81
+TSGWD_1569,NIZAMABAD,136,80,0,True,False,exact_zeros=80
+TSGWD_1570,PEDDAPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1571,PEDDAPALLY,153,1,0,True,False,exact_zeros=1
+TSGWD_1572,PEDDAPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1573,PEDDAPALLY,153,23,0,True,False,exact_zeros=23
+TSGWD_1574,PEDDAPALLY,153,1,0,True,False,exact_zeros=1
+TSGWD_1575,PEDDAPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1576,PEDDAPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1577,PEDDAPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1578,PEDDAPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1579,PEDDAPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1580,PEDDAPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1581,PEDDAPALLY,153,96,0,True,False,exact_zeros=96
+TSGWD_1582,PEDDAPALLY,153,1,0,True,False,exact_zeros=1
+TSGWD_1583,PEDDAPALLY,153,117,0,True,False,exact_zeros=117
+TSGWD_1584,PEDDAPALLY,153,1,0,True,False,exact_zeros=1
+TSGWD_1585,PEDDAPALLY,152,96,0,True,False,exact_zeros=96
+TSGWD_1586,PEDDAPALLY,153,32,0,True,False,exact_zeros=32
+TSGWD_1587,RANGA REDDY,152,8,0,True,False,exact_zeros=8
+TSGWD_1588,RANGA REDDY,140,118,0,True,False,exact_zeros=118
+TSGWD_1589,RANGA REDDY,149,108,0,True,False,exact_zeros=108
+TSGWD_1590,RANGA REDDY,153,28,0,True,False,exact_zeros=28
+TSGWD_1591,RANGA REDDY,153,7,0,True,False,exact_zeros=7
+TSGWD_1592,RANGA REDDY,150,108,0,True,False,exact_zeros=108
+TSGWD_1593,RANGA REDDY,150,108,0,True,False,exact_zeros=108
+TSGWD_1594,RANGA REDDY,149,118,0,True,False,exact_zeros=118
+TSGWD_1595,RANGA REDDY,147,116,0,True,False,exact_zeros=116
+TSGWD_1596,RANGA REDDY,152,24,0,True,False,exact_zeros=24
+TSGWD_1597,RANGA REDDY,153,97,0,True,False,exact_zeros=97
+TSGWD_1598,RANGA REDDY,153,26,0,True,False,exact_zeros=26
+TSGWD_1599,RANGA REDDY,153,97,0,True,False,exact_zeros=97
+TSGWD_1600,RANGA REDDY,153,97,0,True,False,exact_zeros=97
+TSGWD_1601,RANGA REDDY,150,3,0,True,False,exact_zeros=3
+TSGWD_1602,RANGA REDDY,153,2,0,True,False,exact_zeros=2
+TSGWD_1603,RANGA REDDY,137,121,0,True,False,exact_zeros=121
+TSGWD_1604,RANGA REDDY,153,97,0,True,False,exact_zeros=97
+TSGWD_1605,RANGA REDDY,153,97,0,True,False,exact_zeros=97
+TSGWD_1606,RANGA REDDY,149,100,0,True,False,exact_zeros=100
+TSGWD_1607,RANGA REDDY,153,97,0,True,False,exact_zeros=97
+TSGWD_1608,RANGA REDDY,148,107,0,True,False,exact_zeros=107
+TSGWD_1609,RANGA REDDY,153,108,0,True,False,exact_zeros=108
+TSGWD_1610,RANGA REDDY,150,24,0,True,False,exact_zeros=24
+TSGWD_1611,RANGA REDDY,153,24,0,True,False,exact_zeros=24
+TSGWD_1612,RANGA REDDY,153,108,0,True,False,exact_zeros=108
+TSGWD_1613,RANGA REDDY,153,5,0,True,False,exact_zeros=5
+TSGWD_1614,RANGA REDDY,153,24,0,True,False,exact_zeros=24
+TSGWD_1615,RANGA REDDY,153,108,0,True,False,exact_zeros=108
+TSGWD_1616,RANGA REDDY,149,17,0,True,False,exact_zeros=17
+TSGWD_1617,RANGA REDDY,150,110,0,True,False,exact_zeros=110
+TSGWD_1618,RANGA REDDY,149,10,0,True,False,exact_zeros=10
+TSGWD_1619,RANGA REDDY,153,1,0,True,False,exact_zeros=1
+TSGWD_1620,RANGA REDDY,153,1,0,True,False,exact_zeros=1
+TSGWD_1621,RANGA REDDY,153,1,0,True,False,exact_zeros=1
+TSGWD_1622,RANGA REDDY,153,108,0,True,False,exact_zeros=108
+TSGWD_1623,RANGA REDDY,153,1,0,True,False,exact_zeros=1
+TSGWD_1624,RANGA REDDY,153,108,0,True,False,exact_zeros=108
+TSGWD_1625,RANGA REDDY,153,2,0,True,False,exact_zeros=2
+TSGWD_1626,RANGA REDDY,153,108,0,True,False,exact_zeros=108
+TSGWD_1627,RANGA REDDY,153,1,0,True,False,exact_zeros=1
+TSGWD_1631,SANGA REDDY,153,97,1,True,False,exact_zeros=97; negative_values=1
+TSGWD_1632,SANGA REDDY,153,2,0,True,False,exact_zeros=2
+TSGWD_1633,SANGA REDDY,153,1,0,True,False,exact_zeros=1
+TSGWD_1634,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1635,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1636,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1637,SANGA REDDY,153,28,0,True,False,exact_zeros=28
+TSGWD_1638,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1639,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1640,SANGA REDDY,153,3,0,True,False,exact_zeros=3
+TSGWD_1641,SANGA REDDY,153,98,0,True,False,exact_zeros=98
+TSGWD_1642,SANGA REDDY,153,97,0,True,False,exact_zeros=97
+TSGWD_1643,SANGA REDDY,153,112,0,True,False,exact_zeros=112
+TSGWD_1644,SANGA REDDY,153,112,0,True,False,exact_zeros=112
+TSGWD_1645,SANGA REDDY,153,97,0,True,False,exact_zeros=97
+TSGWD_1646,SANGA REDDY,153,0,0,True,True,none
+TSGWD_1647,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1648,SANGA REDDY,153,114,0,True,False,exact_zeros=114
+TSGWD_1649,SANGA REDDY,153,98,0,True,False,exact_zeros=98
+TSGWD_1650,SANGA REDDY,153,55,0,True,False,exact_zeros=55
+TSGWD_1651,SANGA REDDY,153,97,0,True,False,exact_zeros=97
+TSGWD_1652,SANGA REDDY,153,1,0,True,False,exact_zeros=1
+TSGWD_1653,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1654,SANGA REDDY,153,0,0,True,True,none
+TSGWD_1655,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1656,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1657,SANGA REDDY,153,96,0,True,False,exact_zeros=96
+TSGWD_1658,SANGA REDDY,153,1,0,True,False,exact_zeros=1
+TSGWD_1659,SANGA REDDY,153,100,0,True,False,exact_zeros=100
+TSGWD_1660,SANGA REDDY,153,4,0,True,False,exact_zeros=4
+TSGWD_1661,SANGA REDDY,153,0,0,True,True,none
+TSGWD_1662,SANGA REDDY,153,100,0,True,False,exact_zeros=100
+TSGWD_1663,SANGA REDDY,153,115,0,True,False,exact_zeros=115
+TSGWD_1664,SANGA REDDY,153,1,0,True,False,exact_zeros=1
+TSGWD_1665,SANGA REDDY,136,134,0,True,False,exact_zeros=134
+TSGWD_1666,SIDDIPET,153,3,0,True,False,exact_zeros=3
+TSGWD_1667,SIDDIPET,153,100,0,True,False,exact_zeros=100
+TSGWD_1668,SIDDIPET,153,100,0,True,False,exact_zeros=100
+TSGWD_1669,SIDDIPET,153,100,0,True,False,exact_zeros=100
+TSGWD_1670,SIDDIPET,153,1,0,True,False,exact_zeros=1
+TSGWD_1671,SIDDIPET,153,112,0,True,False,exact_zeros=112
+TSGWD_1672,SIDDIPET,153,106,0,True,False,exact_zeros=106
+TSGWD_1673,SIDDIPET,153,112,0,True,False,exact_zeros=112
+TSGWD_1674,SIDDIPET,153,114,0,True,False,exact_zeros=114
+TSGWD_1675,SIDDIPET,153,97,0,True,False,exact_zeros=97
+TSGWD_1676,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1677,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1678,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1679,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1680,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1681,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1682,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1683,SIDDIPET,153,0,0,True,True,none
+TSGWD_1684,SIDDIPET,153,101,0,True,False,exact_zeros=101
+TSGWD_1685,SIDDIPET,153,97,0,True,False,exact_zeros=97
+TSGWD_1686,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1687,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1688,SIDDIPET,153,1,0,True,False,exact_zeros=1
+TSGWD_1689,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1690,SIDDIPET,153,2,0,True,False,exact_zeros=2
+TSGWD_1691,SIDDIPET,153,102,0,True,False,exact_zeros=102
+TSGWD_1692,SIDDIPET,153,112,0,True,False,exact_zeros=112
+TSGWD_1693,SIDDIPET,153,112,0,True,False,exact_zeros=112
+TSGWD_1694,SIDDIPET,149,119,0,True,False,exact_zeros=119
+TSGWD_1695,SIDDIPET,153,98,0,True,False,exact_zeros=98
+TSGWD_1696,SIDDIPET,153,97,0,True,False,exact_zeros=97
+TSGWD_1697,SIDDIPET,153,105,0,True,False,exact_zeros=105
+TSGWD_1698,SIDDIPET,153,0,0,True,True,none
+TSGWD_1699,SIDDIPET,152,112,0,True,False,exact_zeros=112
+TSGWD_1700,SIDDIPET,149,116,0,True,False,exact_zeros=116
+TSGWD_1701,SIDDIPET,153,0,0,True,True,none
+TSGWD_1702,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1703,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1704,SIDDIPET,153,1,0,True,False,exact_zeros=1
+TSGWD_1705,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1706,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1707,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1708,SIDDIPET,153,0,0,True,True,none
+TSGWD_1709,SIDDIPET,153,2,0,True,False,exact_zeros=2
+TSGWD_1710,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1711,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1712,SIDDIPET,153,0,0,True,True,none
+TSGWD_1713,SIDDIPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1714,SIDDIPET,153,1,1,True,False,exact_zeros=1; negative_values=1
+TSGWD_1715,SIDDIPET,136,53,0,True,False,exact_zeros=53
+TSGWD_1716,SIDDIPET,136,130,0,True,False,exact_zeros=130
+TSGWD_1718,SIDDIPET,136,134,0,True,False,exact_zeros=134
+TSGWD_1719,SIDDIPET,140,15,0,True,False,exact_zeros=15
+TSGWD_1720,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1721,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1722,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1723,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1724,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1725,SIRCILLA,153,1,0,True,False,exact_zeros=1
+TSGWD_1726,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1727,SIRCILLA,153,12,0,True,False,exact_zeros=12
+TSGWD_1728,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1729,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1730,SIRCILLA,151,97,0,True,False,exact_zeros=97
+TSGWD_1731,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1732,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1733,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1735,SIRCILLA,153,4,0,True,False,exact_zeros=4
+TSGWD_1736,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1737,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1738,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1741,SIRCILLA,153,1,0,True,False,exact_zeros=1
+TSGWD_1742,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1743,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1744,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1745,SIRCILLA,150,113,0,True,False,exact_zeros=113
+TSGWD_1746,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1747,SIRCILLA,153,1,0,True,False,exact_zeros=1
+TSGWD_1748,SIRCILLA,153,2,0,True,False,exact_zeros=2
+TSGWD_1749,SIRCILLA,153,96,0,True,False,exact_zeros=96
+TSGWD_1751,SURYAPET,153,97,0,True,False,exact_zeros=97
+TSGWD_1752,SURYAPET,153,97,0,True,False,exact_zeros=97
+TSGWD_1753,SURYAPET,153,97,0,True,False,exact_zeros=97
+TSGWD_1754,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1755,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1756,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1757,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1758,SURYAPET,150,96,0,True,False,exact_zeros=96
+TSGWD_1759,SURYAPET,151,96,0,True,False,exact_zeros=96
+TSGWD_1760,SURYAPET,153,48,0,True,False,exact_zeros=48
+TSGWD_1761,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1762,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1763,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1764,SURYAPET,153,0,0,True,True,none
+TSGWD_1765,SURYAPET,153,1,0,True,False,exact_zeros=1
+TSGWD_1766,SURYAPET,153,97,0,True,False,exact_zeros=97
+TSGWD_1767,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1768,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1769,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1770,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1771,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1772,SURYAPET,153,0,0,True,True,none
+TSGWD_1773,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1774,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1775,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1776,SURYAPET,153,97,0,True,False,exact_zeros=97
+TSGWD_1777,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1778,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1779,SURYAPET,153,0,0,True,True,none
+TSGWD_1780,SURYAPET,153,96,0,True,False,exact_zeros=96
+TSGWD_1781,SURYAPET,136,135,0,True,False,exact_zeros=135
+TSGWD_1782,SURYAPET,136,49,0,True,False,exact_zeros=49
+TSGWD_1783,SURYAPET,136,35,0,True,False,exact_zeros=35
+TSGWD_1784,VIKARABAD,152,1,0,True,False,exact_zeros=1
+TSGWD_1785,VIKARABAD,153,2,0,True,False,exact_zeros=2
+TSGWD_1786,VIKARABAD,153,3,0,True,False,exact_zeros=3
+TSGWD_1787,VIKARABAD,153,99,0,True,False,exact_zeros=99
+TSGWD_1788,VIKARABAD,153,2,0,True,False,exact_zeros=2
+TSGWD_1789,VIKARABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_1790,VIKARABAD,153,3,0,True,False,exact_zeros=3
+TSGWD_1791,VIKARABAD,153,3,0,True,False,exact_zeros=3
+TSGWD_1792,VIKARABAD,153,1,0,True,False,exact_zeros=1
+TSGWD_1793,VIKARABAD,153,2,0,True,False,exact_zeros=2
+TSGWD_1794,VIKARABAD,153,2,0,True,False,exact_zeros=2
+TSGWD_1795,VIKARABAD,153,2,0,True,False,exact_zeros=2
+TSGWD_1796,VIKARABAD,153,24,0,True,False,exact_zeros=24
+TSGWD_1797,VIKARABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_1798,VIKARABAD,153,24,0,True,False,exact_zeros=24
+TSGWD_1799,VIKARABAD,153,2,0,True,False,exact_zeros=2
+TSGWD_1800,VIKARABAD,153,12,0,True,False,exact_zeros=12
+TSGWD_1801,VIKARABAD,153,30,0,True,False,exact_zeros=30
+TSGWD_1802,VIKARABAD,153,1,0,True,False,exact_zeros=1
+TSGWD_1803,VIKARABAD,153,2,0,True,False,exact_zeros=2
+TSGWD_1804,VIKARABAD,153,1,0,True,False,exact_zeros=1
+TSGWD_1805,VIKARABAD,141,117,0,True,False,exact_zeros=117
+TSGWD_1806,VIKARABAD,136,110,0,True,False,exact_zeros=110
+TSGWD_1807,WANAPARTHY,153,96,0,True,False,exact_zeros=96
+TSGWD_1808,WANAPARTHY,153,2,0,True,False,exact_zeros=2
+TSGWD_1809,WANAPARTHY,153,2,0,True,False,exact_zeros=2
+TSGWD_1810,WANAPARTHY,153,96,0,True,False,exact_zeros=96
+TSGWD_1811,WANAPARTHY,153,2,0,True,False,exact_zeros=2
+TSGWD_1812,WANAPARTHY,153,96,0,True,False,exact_zeros=96
+TSGWD_1813,WANAPARTHY,153,2,0,True,False,exact_zeros=2
+TSGWD_1814,WANAPARTHY,153,3,0,True,False,exact_zeros=3
+TSGWD_1815,WANAPARTHY,153,2,0,True,False,exact_zeros=2
+TSGWD_1816,WANAPARTHY,153,1,0,True,False,exact_zeros=1
+TSGWD_1817,WANAPARTHY,153,2,0,True,False,exact_zeros=2
+TSGWD_1818,WANAPARTHY,153,97,0,True,False,exact_zeros=97
+TSGWD_1819,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1820,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1821,WARANGAL RURAL,153,100,0,True,False,exact_zeros=100
+TSGWD_1822,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1823,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1824,WARANGAL RURAL,153,99,0,True,False,exact_zeros=99
+TSGWD_1825,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1826,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1827,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1828,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1829,WARANGAL RURAL,153,100,0,True,False,exact_zeros=100
+TSGWD_1830,WARANGAL RURAL,153,99,0,True,False,exact_zeros=99
+TSGWD_1831,WARANGAL RURAL,153,99,0,True,False,exact_zeros=99
+TSGWD_1832,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1833,WARANGAL RURAL,153,99,0,True,False,exact_zeros=99
+TSGWD_1834,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1835,WARANGAL RURAL,153,100,0,True,False,exact_zeros=100
+TSGWD_1836,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1837,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1838,WARANGAL RURAL,153,99,0,True,False,exact_zeros=99
+TSGWD_1839,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1840,WARANGAL RURAL,136,82,0,True,False,exact_zeros=82
+TSGWD_1841,WARANGAL URBAN,153,96,0,True,False,exact_zeros=96
+TSGWD_1842,WARANGAL URBAN,153,96,0,True,False,exact_zeros=96
+TSGWD_1843,WARANGAL URBAN,153,1,0,True,False,exact_zeros=1
+TSGWD_1844,WARANGAL URBAN,153,108,0,True,False,exact_zeros=108
+TSGWD_1845,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1846,WARANGAL URBAN,153,108,0,True,False,exact_zeros=108
+TSGWD_1847,WARANGAL URBAN,153,96,0,True,False,exact_zeros=96
+TSGWD_1848,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1849,WARANGAL URBAN,153,0,0,True,True,none
+TSGWD_1850,WARANGAL RURAL,153,0,0,True,True,none
+TSGWD_1851,WARANGAL URBAN,153,110,0,True,False,exact_zeros=110
+TSGWD_1852,WARANGAL URBAN,153,110,0,True,False,exact_zeros=110
+TSGWD_1853,WARANGAL URBAN,153,96,0,True,False,exact_zeros=96
+TSGWD_1854,WARANGAL URBAN,153,1,0,True,False,exact_zeros=1
+TSGWD_1855,WARANGAL URBAN,153,0,0,True,True,none
+TSGWD_1856,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1857,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1859,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1860,YADADRI,153,0,0,True,True,none
+TSGWD_1861,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1862,YADADRI,152,110,0,True,False,exact_zeros=110
+TSGWD_1863,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1864,NALGONDA,153,14,0,True,False,exact_zeros=14
+TSGWD_1865,YADADRI,140,133,0,True,False,exact_zeros=133
+TSGWD_1866,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1867,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1868,YADADRI,153,1,0,True,False,exact_zeros=1
+TSGWD_1869,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1870,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1871,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1872,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1873,YADADRI,153,127,0,True,False,exact_zeros=127
+TSGWD_1874,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1875,YADADRI,153,102,0,True,False,exact_zeros=102
+TSGWD_1876,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1877,YADADRI,153,56,0,True,False,exact_zeros=56
+TSGWD_1878,NALGONDA,153,98,0,True,False,exact_zeros=98
+TSGWD_1879,NALGONDA,153,98,0,True,False,exact_zeros=98
+TSGWD_1880,YADADRI,153,0,0,True,True,none
+TSGWD_1881,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1882,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_1883,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_1884,YADADRI,153,98,0,True,False,exact_zeros=98
+TSGWD_1885,YADADRI,153,0,0,True,True,none
+TSGWD_1886,NALGONDA,153,102,0,True,False,exact_zeros=102
+TSGWD_1887,YADADRI,153,97,0,True,False,exact_zeros=97
+TSGWD_3001,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3002,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3003,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3004,BHADRADRI,140,122,0,True,False,exact_zeros=122
+TSGWD_3005,BHADRADRI,140,122,0,True,False,exact_zeros=122
+TSGWD_3006,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3007,BHADRADRI,140,123,0,True,False,exact_zeros=123
+TSGWD_3008,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3009,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3010,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3011,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3012,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3013,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3014,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3015,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3016,BHADRADRI,140,121,0,True,False,exact_zeros=121
+TSGWD_3017,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3018,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3019,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3020,BHADRADRI,140,118,0,True,False,exact_zeros=118
+TSGWD_3021,BHADRADRI,140,121,0,True,False,exact_zeros=121
+TSGWD_3022,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3023,BHADRADRI,140,123,0,True,False,exact_zeros=123
+TSGWD_3024,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3025,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3026,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3027,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3028,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3029,BHADRADRI,140,123,0,True,False,exact_zeros=123
+TSGWD_3030,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3031,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3032,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3033,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3034,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3035,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3036,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3037,BHADRADRI,140,122,0,True,False,exact_zeros=122
+TSGWD_3038,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3039,BHADRADRI,140,120,0,True,False,exact_zeros=120
+TSGWD_3040,MULUGU,140,122,0,True,False,exact_zeros=122
+TSGWD_3041,BHUPALPALLY,140,122,0,True,False,exact_zeros=122
+TSGWD_3042,BHUPALPALLY,140,122,0,True,False,exact_zeros=122
+TSGWD_3043,BHUPALPALLY,140,122,0,True,False,exact_zeros=122
+TSGWD_3044,BHUPALPALLY,140,122,0,True,False,exact_zeros=122
+TSGWD_3045,MULUGU,140,122,0,True,False,exact_zeros=122
+TSGWD_3046,MULUGU,140,118,0,True,False,exact_zeros=118
+TSGWD_3047,MULUGU,140,118,0,True,False,exact_zeros=118
+TSGWD_3048,MULUGU,140,118,0,True,False,exact_zeros=118
+TSGWD_3049,MULUGU,140,118,0,True,False,exact_zeros=118
+TSGWD_3050,MULUGU,140,118,0,True,False,exact_zeros=118
+TSGWD_3051,MULUGU,140,118,0,True,False,exact_zeros=118
+TSGWD_3052,MULUGU,140,118,0,True,False,exact_zeros=118
+TSGWD_3053,HYDERABAD,136,136,0,True,False,exact_zeros=136
+TSGWD_3054,HYDERABAD,139,118,0,True,False,exact_zeros=118
+TSGWD_3055,HYDERABAD,139,118,0,True,False,exact_zeros=118
+TSGWD_3056,HYDERABAD,139,118,0,True,False,exact_zeros=118
+TSGWD_3057,HYDERABAD,139,118,0,True,False,exact_zeros=118
+TSGWD_3058,HYDERABAD,139,118,0,True,False,exact_zeros=118
+TSGWD_3059,HYDERABAD,139,118,0,True,False,exact_zeros=118
+TSGWD_3060,HYDERABAD,139,118,0,True,False,exact_zeros=118
+TSGWD_3061,HYDERABAD,139,118,0,True,False,exact_zeros=118
+TSGWD_3062,HYDERABAD,139,121,0,True,False,exact_zeros=121
+TSGWD_3063,JOGULAMBA(GADWAL),136,123,0,True,False,exact_zeros=123
+TSGWD_3064,JOGULAMBA(GADWAL),140,119,0,True,False,exact_zeros=119
+TSGWD_3065,JOGULAMBA(GADWAL),140,119,0,True,False,exact_zeros=119
+TSGWD_3066,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3067,KHAMMAM,140,5,0,True,False,exact_zeros=5
+TSGWD_3068,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3069,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3070,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3071,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3072,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3073,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3074,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3075,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3076,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3077,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3078,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3079,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3080,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3081,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3082,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3083,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3084,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3085,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3086,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3087,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3088,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3089,KHAMMAM,140,118,0,True,False,exact_zeros=118
+TSGWD_3090,MAHABUBABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3091,MAHABUBABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3092,MAHABUBABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3093,MAHABUBABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3094,MAHABUBABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3095,MAHBUBNAGAR,140,118,0,True,False,exact_zeros=118
+TSGWD_3096,NARAYANPET,140,123,0,True,False,exact_zeros=123
+TSGWD_3097,MAHBUBNAGAR,140,118,0,True,False,exact_zeros=118
+TSGWD_3098,NARAYANPET,140,118,0,True,False,exact_zeros=118
+TSGWD_3099,NARAYANPET,140,118,0,True,False,exact_zeros=118
+TSGWD_3100,MAHBUBNAGAR,140,123,0,True,False,exact_zeros=123
+TSGWD_3101,MEDAK,139,118,0,True,False,exact_zeros=118
+TSGWD_3102,MEDAK,139,118,0,True,False,exact_zeros=118
+TSGWD_3103,MEDAK,139,118,0,True,False,exact_zeros=118
+TSGWD_3104,MEDAK,139,118,0,True,False,exact_zeros=118
+TSGWD_3105,NAGARKURNOOL,140,118,0,True,False,exact_zeros=118
+TSGWD_3106,NAGARKURNOOL,140,118,0,True,False,exact_zeros=118
+TSGWD_3107,NAGARKURNOOL,140,118,0,True,False,exact_zeros=118
+TSGWD_3108,NAGARKURNOOL,140,118,0,True,False,exact_zeros=118
+TSGWD_3109,NAGARKURNOOL,140,118,0,True,False,exact_zeros=118
+TSGWD_3110,NALGONDA,151,96,0,True,False,exact_zeros=96
+TSGWD_3111,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3112,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3113,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3114,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3115,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3116,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3117,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3118,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3119,NIZAMABAD,140,120,0,True,False,exact_zeros=120
+TSGWD_3120,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3121,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3122,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3123,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3124,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3125,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3126,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3127,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3128,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3129,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3130,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3131,NIZAMABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3132,VIKARABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3133,VIKARABAD,137,134,0,True,False,exact_zeros=134
+TSGWD_3134,VIKARABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3135,VIKARABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3136,VIKARABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3137,VIKARABAD,153,1,0,True,False,exact_zeros=1
+TSGWD_3138,VIKARABAD,136,136,0,True,False,exact_zeros=136
+TSGWD_3139,VIKARABAD,140,128,0,False,False,exact_zeros=128; missing_coordinates
+TSGWD_3140,VIKARABAD,140,118,0,True,False,exact_zeros=118
+TSGWD_3141,VIKARABAD,140,119,0,True,False,exact_zeros=119
+TSGWD_3142,NALGONDA,153,97,0,True,False,exact_zeros=97
+TSGWD_4001,HYDERABAD,139,118,0,True,False,exact_zeros=118
+TSGWD_4002,JOGULAMBA(GADWAL),140,121,0,True,False,exact_zeros=121
+TSGWD_4003,KAMAREDDY,140,123,0,True,False,exact_zeros=123
+TSGWD_4004,KAMAREDDY,140,123,0,True,False,exact_zeros=123
+TSGWD_4005,KHAMMAM,140,128,0,True,False,exact_zeros=128
+TSGWD_4006,KHAMMAM,140,128,0,True,False,exact_zeros=128
+TSGWD_4007,MEDCHAL,140,126,0,True,False,exact_zeros=126
+TSGWD_4008,NAGARKURNOOL,140,124,0,True,False,exact_zeros=124
+TSGWD_4009,NALGONDA,140,124,0,True,False,exact_zeros=124
+TSGWD_4010,NIZAMABAD,140,124,0,True,False,exact_zeros=124
+TSGWD_4011,NIZAMABAD,140,124,0,True,False,exact_zeros=124
+TSGWD_4012,NIZAMABAD,140,124,0,True,False,exact_zeros=124
+TSGWD_4013,NIZAMABAD,140,124,0,True,False,exact_zeros=124
+TSGWD_4014,WANAPARTHY,140,118,0,True,False,exact_zeros=118
+TSGWD_4015,MAHABUBABAD,140,118,0,True,False,exact_zeros=118
